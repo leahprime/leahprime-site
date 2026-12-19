@@ -6,7 +6,7 @@ When an item becomes a page, move it to Published with the date.
 
 ## Ideas
 
-- [ ] 
+- [ ] The Ring Cycle | opera review | opera reviews | none 
 
 ## Drafting
 
