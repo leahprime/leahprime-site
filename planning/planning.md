@@ -25,3 +25,4 @@ When an item becomes a page, move it to Published with the date.
 - [x] Me page | page | meta | 2026-12-17
 - [x] Notes on becoming a morning person | note | habits, sleep, morning-routine, attention, identity | 2026-12-23
 - [x] The privilege of decline: navigating the meaning crisis in the age of AI | note | ai, identity, meaning, athletics, ego-death | 2026-12-24
+- [x] On sleeping well | note | sleep, habits, nervous-system, health | 2026-12-24
