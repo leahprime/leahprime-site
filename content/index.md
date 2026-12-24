@@ -10,7 +10,7 @@ I'm always happy to connect with people doing interesting things. You can email 
 
 ## Start here
 
-- [[me|About me]]: who I am, what I care about, where to find me
+- [[me|Who is Leah (Prime)?]]
 
 ## Notes
 
