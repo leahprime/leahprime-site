@@ -2,8 +2,8 @@
 
 // put your custom CSS here!
 
-// Home and About pages: hide the date and reading time.
-body[data-slug="index"] .content-meta,
-body[data-slug="me"] .content-meta {
+// Hide the date and reading time under page titles. Posts show their
+// publication date in the properties table instead.
+.content-meta {
   display: none;
 }
