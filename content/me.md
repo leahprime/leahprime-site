@@ -15,13 +15,14 @@ quartz-properties: false
 - Writing: [Substack](https://leahprime.substack.com/)
 - Twitter: [@leahprime](https://www.x.com/leahprime)
 
-## Things I care about
-- Technology: cybernetics, humane design, occult / esoteric use and history of technology, creative technology
-- Cognitive security: mis- and disinformation, information literacy
-- AI
-- Richard Wagner's *Ring Cycle* 
-- Books, reading: Western Canon/Great Books
-- Emergent phenomenology: awe, psychedelics, ufology, spiritual emergence, *Stendhal syndrome*, meditative states (*samadhi*, *jhana*)
-- Spiritual devotion and practice: *dharma*, [non-dual tantrik shaivism](https://www.tantrailluminated.org/), the Western occult tradition
-- Mountaineering
-- Telemark skiing
+## Interests:
+
+- Reading, broadly and across many domains
+- Emergent phenomenology, including ufology, psychedelics, spiritual emergence, meditative states (like *jhanas* or *samadhi*), awe and Stendhal syndrome
+- Skiing
+- Richard Wagner's *Ring Cycle* (*Der Ring des Nibelungen*)
+- Spiritual practice
+  - Western esoteric traditions
+  - Meditation
+  - Dharma lineages
+  - Non-dual Tantrik Shaivism (as taught by [Hareesh (Christopher Wallis)](https://www.tantrailluminated.org/))
