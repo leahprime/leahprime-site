@@ -8,13 +8,6 @@ status: in progress
 quartz-properties: false
 ---
 
-## Find me elsewhere:
-
-- Podcasts
-  - *Mystery School Rejects* on [Spotify](https://open.spotify.com/show/1EN8YYs0eVHZ72Eb9PVQzw?) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/mystery-school-rejects/id6847121514) with my cohosts [Steff](https://moonandmouth.substack.com/) and [Garett](https://portalogy.substack.com/)
-- Writing: [Substack](https://leahprime.substack.com/)
-- Twitter: [@leahprime](https://www.x.com/leahprime)
-
 ## Interests:
 
 - Reading, broadly and across many domains
@@ -26,3 +19,10 @@ quartz-properties: false
   - Meditation
   - Dharma lineages
   - Non-dual Tantrik Shaivism (as taught by [Hareesh (Christopher Wallis)](https://www.tantrailluminated.org/))
+
+## Find me elsewhere:
+
+- Podcasts
+  - *Mystery School Rejects* on [Spotify](https://open.spotify.com/show/1EN8YYs0eVHZ72Eb9PVQzw?) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/mystery-school-rejects/id6847121514) with my cohosts [Steff](https://moonandmouth.substack.com/) and [Garett](https://portalogy.substack.com/)
+- Writing: [Substack](https://leahprime.substack.com/)
+- Twitter: [@leahprime](https://www.x.com/leahprime)
