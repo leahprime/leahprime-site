@@ -5,6 +5,7 @@ tags:
 created: 2026-12-17
 modified: 2026-12-17
 status: in progress
+quartz-properties: false
 ---
 
 ## Find me elsewhere:

@@ -2,7 +2,8 @@
 
 // put your custom CSS here!
 
-// Home page: hide the date and reading time.
-body[data-slug="index"] .content-meta {
+// Home and About pages: hide the date and reading time.
+body[data-slug="index"] .content-meta,
+body[data-slug="me"] .content-meta {
   display: none;
 }
