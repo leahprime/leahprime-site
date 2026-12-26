@@ -73,4 +73,4 @@ I don't have to worry about being good, which means I can do it for the love of 
 
 ## See also
 - [[becoming-a-morning-person|Notes on becoming a morning person]]
-- [[the-dsm-and-mental-health-care|The DSM & Mental Health Care]]
+- [[the-dsm-and-mental-health-care|The DSM & mental health care]]

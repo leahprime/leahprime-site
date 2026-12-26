@@ -1,6 +1,6 @@
 ---
 type: leahpri-post
-title: "The DSM & Mental Health Care"
+title: "The DSM & mental health care"
 description: "Thoughts on the DSM and mental health care"
 form: field-note
 status: posted

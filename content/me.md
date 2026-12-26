@@ -11,7 +11,7 @@ published: 2026-12-17
 quartz-properties: false
 ---
 
-## Interests:
+## Interests
 
 - Reading, broadly and across many domains
 - Emergent phenomenology, including ufology, psychedelics, spiritual emergence, meditative states (like *jhanas* or *samadhi*), awe and Stendhal syndrome
@@ -23,7 +23,7 @@ quartz-properties: false
   - Dharma lineages
   - Non-dual Tantrik Shaivism (as taught by [Hareesh (Christopher Wallis)](https://www.tantrailluminated.org/))
 
-## Find me elsewhere:
+## Find me elsewhere
 
 - Podcasts
   - *Mystery School Rejects* on [Spotify](https://open.spotify.com/show/1EN8YYs0eVHZ72Eb9PVQzw?) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/mystery-school-rejects/id6847121514) with my cohosts [Steff](https://moonandmouth.substack.com/) and [Garett](https://portalogy.substack.com/)

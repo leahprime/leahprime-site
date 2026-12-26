@@ -8,11 +8,6 @@
   display: none;
 }
 
-// No Explorer on the homepage: New and Categories do that job there.
-body[data-slug="index"] .explorer {
-  display: none;
-}
-
 // Post lists (the ```base blocks on the homepage and category pages): plain
 // bullets, with the publication date in small italics after each link.
 .bases-inline {

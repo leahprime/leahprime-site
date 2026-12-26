@@ -81,6 +81,7 @@ for (const file of files) {
   if (/\{\{.*?\}\}/.test(raw)) add("still has a template placeholder ({{ }})")
   if (/Quotation, if any/.test(prose)) add("still has the template's epigraph")
   if (/^#{1,6}[ \t]*$/m.test(prose)) add("has an empty heading")
+  if (/^#{1,6} .*:[ \t]*$/m.test(prose)) add("has a heading that ends with a colon")
   if (/^[ \t]*[-*][ \t]*$/m.test(prose)) add("has an empty bullet")
   if (!body.trim()) add("has no text")
 

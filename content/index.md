@@ -50,7 +50,7 @@ views:
 
 </div>
 
-## Find me elsewhere:
+## Find me elsewhere
 
 ![[me#^elsewhere]]
 

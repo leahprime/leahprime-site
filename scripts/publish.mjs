@@ -241,6 +241,17 @@ for (const { post, note, page, target, before } of results) {
   const verb = before === null ? "Added" : "Updated"
   console.log(`${dry ? "Would be " + verb.toLowerCase() : verb}: ${post.title} (/${post.slug})`)
 }
+// Tags are worth having once two posts share them, so point out new ones.
+const tagsOf = (p) => (Array.isArray(p.props.tags) ? p.props.tags.map(String) : [])
+const others = (post) => posts.filter((p) => p !== post && p.props.status === "posted")
+for (const { post, before } of results) {
+  const used = new Set(others(post).flatMap(tagsOf))
+  const fresh = tagsOf(post).filter((t) => !used.has(t) && !before?.includes(`  - ${t}\n`))
+  if (fresh.length > 0) {
+    console.log(`\nNo other post uses these tags yet: ${fresh.join(", ")}`)
+    console.log(`Tags in use: ${[...used].sort().join(", ")}`)
+  }
+}
 if (changed > 0 && !dry) {
   console.log("\nNext: look it over with `git diff`, commit, and push to publish.")
 }

@@ -15,6 +15,8 @@ Every post has one category, set by `form`. Its category page and the homepage p
 
 ## Titles and addresses
 
+- Titles and headings are in sentence case: capitalize the first word and names only, like "The DSM & mental health care". Category names (Field Notes, Reflections, Essays, Reviews) keep their capitals.
+- Headings don't end with a colon.
 - Titles don't mention the category. It shows as `form` in the Properties box.
 - The file name is the web address: lowercase with hyphens, the same as `slug`.
 - All pages sit directly in `content/`, not in category folders, so changing a post's category never breaks its link.
@@ -26,7 +28,8 @@ Posts use `type: leahpri-post` and these properties, in this order: `type`, `tit
 - `description` is in my own words, taken from the piece. It shows in link previews and search results.
 - `status` is `posted` for anything in `content/`. Drafts don't go in this repo, which is public.
 - Dates are `YYYY-MM-DD`. `modified` is for meaningful revisions, not typo fixes.
-- Tags are lowercase with hyphens. Lists have one item per line.
+- Tags are lowercase with hyphens. Reuse existing tags, and add a new one only when a second post would use it.
+- Lists have one item per line.
 - `related` lists other posts, and "See also" at the end shows the same ones. Leave out "See also" if there are none.
 
 Other pages (home, About, category pages) use `type: page` and need a `title` and `description`.
@@ -35,11 +38,12 @@ Other pages (home, About, category pages) use `type: page` and need a `title` an
 
 - New (homepage) and the category pages fill themselves in from post properties. Don't edit them to add a post.
 - New shows the latest 10 in two columns of five. Category pages do the same, then list older posts underneath in one long list. All lists run newest to oldest.
+- The RSS feed has posts only. That's a small change to Quartz's own code (`postsOnly` in `quartz/plugins/builtins/contentIndex.ts`), so check it after updating Quartz.
 - Any list of posts shows the publication date after the link in small italics, like _Dec 26, 2026_.
 
 ## Homepage
 
-The order is: intro, Start here, New, Categories, Find me elsewhere, Friends. "Find me elsewhere" is kept on the About page (`me.md`), and the homepage shows a copy, so edit it there. Graph view is off across the site, and the Explorer is hidden on the homepage.
+The order is: intro, Start here, New, Categories, Find me elsewhere, Friends. "Find me elsewhere" is kept on the About page (`me.md`), and the homepage shows a copy, so edit it there. Graph view and the Explorer are off across the site; New, the category pages and search do that job.
 
 ## Links and embeds
 
