@@ -18,7 +18,7 @@ Every post has one category, set by `form`. Its category page and the homepage p
 - Titles and headings are in sentence case: capitalize the first word and names only, like "The DSM & mental health care". Category names (Field Notes, Reflections, Essays, Reviews) keep their capitals.
 - Headings don't end with a colon.
 - Titles don't mention the category. It shows in the breadcrumbs (Leah (Prime) > Writing > Field Notes > Title, in small, light type, from `quartz/components/PostBreadcrumbs.tsx`).
-- Under the title, posts show the description in italics, then the date and tags in small, light type (`quartz/components/PostMeta.tsx`). The properties box is off.
+- Under the title, posts show one line with the date and tags in small, light type (`quartz/components/PostMeta.tsx`). The description isn't shown on the page. The properties box is off.
 - The file name is the web address: lowercase with hyphens, the same as `slug`.
 - All pages sit directly in `content/`, not in category folders, so changing a post's category never breaks its link.
 
@@ -44,7 +44,7 @@ Other pages (home, About, category pages) use `type: page` and need a `title` an
 
 ## Homepage
 
-The order is: intro, Start here, New, Categories, Find me elsewhere, Friends. "Find me elsewhere" is kept on the About page (`me.md`), and the homepage shows a copy, so edit it there. Every page has the same header and no left pane: my name (home), then Me, Writing, Friends, Links and Substack, then search and dark mode. The links are a list in `quartz/components/SiteHeader.tsx`. Links shows up once `content/links.md` exists. Writing (`writing.md`) lists every post by category; add Reviews to it when the first review is published. Graph view and the Explorer are off.
+The order is: intro, Start here, New, Categories, Find me elsewhere, Friends. "Find me elsewhere" is kept on the About page (`me.md`), and the homepage shows a copy, so edit it there. Every page has the same header and no left pane: my name (home), then Me, Writing, Friends, Links and Substack, then search and dark mode. The links are plain words: a glowing neon line appears under one when you hover, and stays under the section you're in. The links are a list in `quartz/components/SiteHeader.tsx`. Links shows up once `content/links.md` exists. Writing (`writing.md`) lists every post by category; add Reviews to it when the first review is published. Graph view and the Explorer are off.
 
 ## Links and embeds
 
@@ -75,3 +75,14 @@ Ideas, drafts and what's been published are tracked in Obsidian, not here.
 ## Caching
 
 `content/_headers` lets browsers keep scripts and styles for a week. Their file names change with their contents, so updates still show right away.
+
+## Colors
+
+Dark gray background (not near-black, so white text isn't harsh), soft white text, pink-lilac links, and one neon violet-pink. No yellow or orange. The light mode uses darker versions of the same colors.
+
+- The colors are in `quartz.config.yaml` under `theme.colors`. `tertiary` is the neon.
+- Keep the neon rare: the halo around my name, the section you're in, footnote numbers, and the glow around links.
+- Links have lilac text with 10% of the neon mixed in (`secondary`), no underline, and the same halo as my name: 10% normally, 30% when you hover. Set in `quartz/styles/custom.scss`.
+- People who ask their device for more contrast get underlines instead of the glow.
+- Lilac only means "you can click this". Quiet details use `gray`; lines, borders and the bar beside quotes use `lightgray`.
+- Everyone sees dark mode first, whatever their device uses, and the button switches (`quartz/components/DarkByDefault.tsx`).

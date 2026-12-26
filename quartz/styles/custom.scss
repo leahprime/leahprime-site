@@ -3,7 +3,7 @@
 // put your custom CSS here!
 
 // Hide the date and reading time under page titles. Posts show their
-// publication date in the lines under the title instead (.post-meta).
+// publication date in the line under the title instead (.post-meta).
 .content-meta {
   display: none;
 }
@@ -141,7 +141,7 @@
   }
 }
 
-// The header: my name (home), a row of boxed links, then search and dark mode.
+// The header: my name (home), a row of links, then search and dark mode.
 .page-header > header {
   display: flex;
   align-items: center;
@@ -161,28 +161,54 @@
   }
 
   .site-name {
+    color: var(--dark);
     font-size: 1.3rem;
     font-weight: $boldWeight;
+    text-shadow: var(--name-glow);
   }
 
+  // A neon line draws itself under a link when you hover, and stays on under the section you're
+  // in. The words don't glow, so these look different from links in text.
   .site-links {
     display: flex;
     flex: 1;
-    gap: 3px;
+    gap: 1.75rem;
+    margin-left: 1rem;
 
     a {
-      flex: auto;
-      padding: 0.3rem 0.5rem;
-      border: 1px dotted var(--gray);
+      position: relative;
+      padding: 0.4rem 0;
       color: var(--darkgray);
-      font-size: 0.9rem;
+      font-size: 0.95rem;
       font-weight: $semiBoldWeight;
-      text-align: center;
+      text-shadow: none;
 
-      &:hover,
-      &[aria-current] {
-        border-style: solid;
-        color: var(--secondary);
+      &::after {
+        content: "";
+        position: absolute;
+        inset: auto 0 0.15rem;
+        height: 2px;
+        border-radius: 1px;
+        background: var(--tertiary);
+        box-shadow: var(--line-glow);
+        opacity: 0;
+        transform: scaleX(0);
+        transition:
+          transform 0.25s ease,
+          opacity 0.25s ease;
+      }
+
+      &:hover::after,
+      &:focus-visible::after,
+      &[aria-current]::after {
+        opacity: 1;
+        transform: none;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        &::after {
+          transition: none;
+        }
       }
     }
   }
@@ -213,11 +239,15 @@
     }
 
     .site-links {
-      display: grid;
       flex: 0 0 100%;
-      grid-auto-flow: column;
-      grid-auto-columns: 1fr;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-left: 0;
       order: 1;
+
+      a {
+        padding: 0.6rem 0;
+      }
     }
   }
 }
@@ -246,11 +276,12 @@
 
   // The page you're on.
   .breadcrumb-element:last-child a {
-    color: var(--darkgray);
+    color: var(--gray);
+    text-shadow: none;
   }
 }
 
-// Under a post's title: the description, then the date and tags in small, light type.
+// Under a post's title: the date and tags in small, light type.
 .post-meta {
   margin: 0.5rem 0 2rem;
 
@@ -258,12 +289,8 @@
     margin: 0;
   }
 
-  .post-description {
-    font-style: italic;
-  }
-
   .post-details {
-    margin-top: 0.4rem;
+    color: var(--gray);
     font-size: 0.85rem;
     line-height: 1.4;
 
@@ -272,4 +299,67 @@
       font-weight: 300;
     }
   }
+}
+
+// The neon accent (--tertiary) is rare: the halo around my name, the section you're in, footnote
+// numbers, and the glow around links. Links use the same halo as my name, only fainter: 10% at
+// rest and 30% when you hover. Their text stays light, so the glow is what changes.
+@function halo($near, $far) {
+  @return 0 0 6px color-mix(in srgb, var(--tertiary) $near, transparent),
+    0 0 20px color-mix(in srgb, var(--tertiary) $far, transparent);
+}
+
+:root {
+  --name-glow: 0 0 14px color-mix(in srgb, var(--tertiary) 35%, transparent);
+  --link-glow: #{halo(10%, 10%)};
+  --link-glow-hover: #{halo(30%, 30%)};
+  --line-glow: #{halo(30%, 30%)};
+}
+
+:root[saved-theme="dark"] {
+  --name-glow: #{halo(80%, 70%)};
+  --line-glow: #{halo(80%, 70%)};
+}
+
+a {
+  text-shadow: var(--link-glow);
+  transition:
+    color 0.2s ease,
+    text-shadow 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--dark);
+    text-shadow: var(--link-glow-hover);
+  }
+
+  &.internal {
+    background-color: transparent;
+    padding: 0;
+  }
+}
+
+// People who ask their device for more contrast get underlines instead of a glow.
+@media (prefers-contrast: more) {
+  :root,
+  :root[saved-theme="dark"] {
+    --name-glow: none;
+    --link-glow: none;
+    --link-glow-hover: none;
+    --line-glow: none;
+  }
+
+  article a {
+    text-decoration: underline;
+  }
+}
+
+article a.footnote-link {
+  color: var(--tertiary);
+}
+
+// The bar beside quotes isn't a link, so it isn't lilac.
+blockquote,
+.transclude {
+  border-left-color: var(--lightgray);
 }

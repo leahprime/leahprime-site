@@ -1,5 +1,6 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import { componentRegistry } from "./quartz/components/registry"
+import { darkByDefault } from "./quartz/components/DarkByDefault"
 import { withCategory } from "./quartz/components/PostBreadcrumbs"
 import PostMeta from "./quartz/components/PostMeta"
 import SiteHeader from "./quartz/components/SiteHeader"
@@ -16,14 +17,22 @@ if (breadcrumbs.length > 0) {
   }
 }
 
+// Start in dark mode (see quartz/components/DarkByDefault.tsx).
+for (const [name, { component, source, manifest }] of [...componentRegistry.getAll()]) {
+  if (/darkmode$/i.test(name)) {
+    const wrapped = darkByDefault(component as QuartzComponentConstructor)
+    componentRegistry.register(name, wrapped, source, manifest)
+  }
+}
+
 export default config
 // loadQuartzConfig already built the layout; passing overrides (even none) rebuilds it, so the
-// breadcrumbs above are used.
+// breadcrumbs and dark mode above are used.
 export const layout = await loadQuartzLayout({})
 
 // The row of links at the top of every page (see quartz/components/SiteHeader.tsx).
 layout.defaults.header = [SiteHeader(), ...(layout.defaults.header ?? [])]
-// The description, date and tags under a post's title (see quartz/components/PostMeta.tsx).
+// The date and tags under a post's title (see quartz/components/PostMeta.tsx).
 layout.defaults.beforeBody = [...(layout.defaults.beforeBody ?? []), PostMeta()]
 // The not-found page has a bare layout by default, with no header.
 layout.byPageType["404"] = { ...layout.byPageType["404"], frame: "default" }

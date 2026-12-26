@@ -25,25 +25,25 @@ configuration:
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#f7f5f9"
+        lightgray: "#e2dce8"
+        gray: "#6c5f75"
+        darkgray: "#2b2530"
+        dark: "#17131b"
+        secondary: "#64417c"
+        tertiary: "#b0129f"
+        highlight: rgba(92, 70, 120, 0.08)
+        textHighlight: rgba(238, 92, 240, 0.25)
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#1e1c21"
+        lightgray: "#34303a"
+        gray: "#b6a7b8"
+        darkgray: "#eeebf0"
+        dark: "#eeebf0"
+        secondary: "#d3badc"
+        tertiary: "#ee5cf0"
+        highlight: rgba(208, 196, 218, 0.08)
+        textHighlight: rgba(238, 92, 240, 0.3)
   links:
     markdownLinkResolution: shortest
   contentIndex:
