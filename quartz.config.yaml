@@ -250,7 +250,6 @@ plugins:
         - description
         - published
         - tags
-        - aliases
       excludedProperties: []
       hidePropertiesView: false
     order: 5

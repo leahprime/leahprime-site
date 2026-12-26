@@ -17,7 +17,7 @@ Every post has one category, set by `form`. Its category page and the homepage p
 
 - Titles and headings are in sentence case: capitalize the first word and names only, like "The DSM & mental health care". Category names (Field Notes, Reflections, Essays, Reviews) keep their capitals.
 - Headings don't end with a colon.
-- Titles don't mention the category. It shows as `form` in the Properties box.
+- Titles don't mention the category. It shows in the breadcrumbs (Home ❯ Field Notes ❯ Title, from `quartz/components/PostBreadcrumbs.tsx`) and as `form` in the Properties box.
 - The file name is the web address: lowercase with hyphens, the same as `slug`.
 - All pages sit directly in `content/`, not in category folders, so changing a post's category never breaks its link.
 
@@ -28,7 +28,7 @@ Posts use `type: leahpri-post` and these properties, in this order: `type`, `tit
 - `description` is in my own words, taken from the piece. It shows in link previews and search results.
 - `status` is `posted` for anything in `content/`. Drafts don't go in this repo, which is public.
 - Dates are `YYYY-MM-DD`. `modified` is for meaningful revisions, not typo fixes.
-- Tags are lowercase with hyphens. Reuse existing tags, and add a new one only when a second post would use it.
+- Tags are lowercase with hyphens. Claude suggests them when a post is published, and I can change them before it's committed. Reuse existing tags, and add a new one only when a second post would use it.
 - Lists have one item per line.
 - `related` lists other posts, and "See also" at the end shows the same ones. Leave out "See also" if there are none.
 
