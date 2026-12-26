@@ -67,8 +67,8 @@ body[data-slug="index"] .explorer {
   }
 }
 
-// Two columns on the homepage (one on phones).
-.new-posts .bases-list-group-list,
+// Two columns (one on phones).
+.bases-inline .bases-list-group-list,
 .categories ul {
   columns: 2;
   column-gap: 2rem;
@@ -78,21 +78,37 @@ body[data-slug="index"] .explorer {
   }
 }
 
-.new-posts .bases-list-group-list {
-  margin: 0;
-}
-
 .categories li {
   break-inside: avoid;
 }
 
-// New shows the latest 10 posts: start the second column after the fifth,
-// even if titles wrap.
-.new-posts .bases-list-item:nth-child(5) {
-  break-after: column;
+.new-posts .bases-list-group-list {
+  margin: 0;
+}
+
+// The latest 10 posts sit in the two columns, 5 in each even if titles wrap.
+// On category pages, older posts follow as one long list underneath.
+.bases-inline .bases-list-item {
+  &:nth-child(5) {
+    break-after: column;
+  }
+
+  &:nth-child(n + 11) {
+    column-span: all;
+  }
+
+  &:nth-child(11) {
+    margin-top: 1.6rem;
+  }
 
   @media all and ($mobile) {
-    break-after: auto;
+    &:nth-child(5) {
+      break-after: auto;
+    }
+
+    &:nth-child(11) {
+      margin-top: 0;
+    }
   }
 }
 

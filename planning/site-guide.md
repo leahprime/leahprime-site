@@ -34,7 +34,7 @@ Other pages (home, About, category pages) use `type: page` and need a `title` an
 ## Post lists
 
 - New (homepage) and the category pages fill themselves in from post properties. Don't edit them to add a post.
-- New shows the latest 10. All lists run newest to oldest.
+- New shows the latest 10 in two columns of five. Category pages do the same, then list older posts underneath in one long list. All lists run newest to oldest.
 - Any list of posts shows the publication date after the link in small italics, like _Dec 26, 2026_.
 
 ## Homepage
