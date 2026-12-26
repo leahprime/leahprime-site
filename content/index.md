@@ -12,12 +12,18 @@ I'm always happy to connect with people doing interesting things. You can email 
 
 - [[me|Who is Leah (Prime)?]]
 
-## Notes
+## Field Notes
 
 - [[the-dsm-and-mental-health-care|Field Note: The DSM & Mental Health Care]] *(Dec 26, 2026)*
 - [[on-sleeping-well|Field Note: On sleeping well]] *(Dec 24, 2026)*
-- [[the-privilege-of-decline|The privilege of decline: navigating the meaning crisis in the age of AI]] *(Dec 24, 2026)*
+
+## Reflections
+
 - [[becoming-a-morning-person|Notes on becoming a morning person]] *(Dec 23, 2026)*
+
+## Essays
+
+- [[the-privilege-of-decline|The privilege of decline: navigating the meaning crisis in the age of AI]] *(Dec 24, 2026)*
 
 ## Find me elsewhere:
 

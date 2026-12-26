@@ -9,14 +9,17 @@ tags:
   - mental-health
   - diagnosis
   - therapy
+  - identity
 created: 2026-12-26
 modified: 
 published: 2026-12-26
 aliases: []
-related: []
+related:
+  - "[[becoming-a-morning-person]]"
+  - "[[the-privilege-of-decline]]"
 sources:
   - "https://x.com/chercher_ai/status/1738626137859989899"
-slug:
+slug: the-dsm-and-mental-health-care
 ---
 
 Thoughts on the DSM and mental health care, which distill to:
@@ -39,3 +42,7 @@ Thoughts on the DSM and mental health care, which distill to:
 
 6. For many, many people: tactical interventions are much more successful than protracted talk therapy. Especially among the cognitive class, where *thinking* through problems readily becomes a stand-in for *acting* on problems, talk therapy reinforces this pattern. Exposure therapy for OCD is one example: therapists giving plastic toy spiders to patients with severe phobias. These interventions work. They're not sophisticated. They don't have to be. 
 	1. It would be remiss to not mention: tactical intervention is often found outside the therapeutic environment entirely! E.g., money and financial security are enormous mitigators of anxiety and depression.
+
+## See also
+- [[becoming-a-morning-person|Notes on becoming a morning person]]
+- [[the-privilege-of-decline|The privilege of decline: navigating the meaning crisis in the age of AI]]

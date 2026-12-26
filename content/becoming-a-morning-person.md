@@ -2,16 +2,28 @@
 type: leahpri-post
 title: Notes on becoming a morning person
 description: '~6 weeks into "early rising" and have thoughts to share: interventions, process, ego attachments, and personal considerations beyond the mechanics of "getting up."'
-form: note
+form: reflection
 status: posted
-tags: [habits, sleep, morning-routine, attention, identity]
+tags:
+  - habits
+  - sleep
+  - morning-routine
+  - nervous-system
+  - attention
+  - identity
 created: 2026-12-22
 modified: 2026-12-23
 published: 2026-12-23
-aliases: ["Becoming a morning person", "Morning person"]
-related: []
-sources: ["Christopher Wallis (Hareesh), teachings on non-dual Tantrik Shaivism", "Julia Cameron, The Artist's Way (morning pages)"]
-slug:
+aliases:
+  - Becoming a morning person
+  - Morning person
+related:
+  - "[[on-sleeping-well]]"
+  - "[[the-privilege-of-decline]]"
+sources:
+  - "Christopher Wallis (Hareesh), teachings on non-dual Tantrik Shaivism"
+  - "Julia Cameron, The Artist's Way (morning pages)"
+slug: becoming-a-morning-person
 ---
 
 I am ~6 weeks into "early rising" and have thoughts to share: interventions, process, ego attachments, and personal considerations beyond the mechanics of "getting up."
@@ -62,8 +74,11 @@ I suspect this ego attachment is lingering resentment from four years of high sc
 
 *Fake it till you make it* is a legitimate and powerful strategy for personal change. It's basic and anodyne, to the point of flippancy, *but it works*. You have to live (act, behave, discern, and practice) as if you're already there. 
 * "What does a person who's already (x) do?" - and then do those things. Develop a theory of mind for a person who's already where you want to be, and reverse-engineer their habits, decisions, and behaviors.[^3]
-* I decided I wanted to be a Person Who Got Shit Done, because I've always admired the attitude, discipline, and capability exhibited by early-morning people: I thought they possessed some *sine qua non* quality that was fundamentally out of my reach. It wasn't. I just had to kill the sleep-late story about myself. 
+* I decided I wanted to be a Person Who Got Shit Done, because I've always admired the attitude, discipline, and capability exhibited by early-morning people: I thought they possessed some *sine qua non* quality that was fundamentally out of my reach. It wasn't. I just had to kill the sleep-late story about myself.
 
+## See also
+- [[on-sleeping-well|Field Note: On sleeping well]]
+- [[the-privilege-of-decline|The privilege of decline: navigating the meaning crisis in the age of AI]]
 
 [^1]: A close friend once told me he asks himself, "What would a person who loved himself do?" 
 

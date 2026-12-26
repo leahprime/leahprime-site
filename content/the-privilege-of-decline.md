@@ -2,7 +2,7 @@
 type: leahpri-post
 title: "The privilege of decline: navigating the meaning crisis in the age of AI"
 description: Brilliant, driven people will experience a "crisis of meaning" due to AI. To navigate this, we can learn a lot from how athletes navigate their "post-peak" identity, and the inner (or spiritual) work on the path towards wholeness.
-form: note
+form: essay
 status: posted
 tags:
   - ai
@@ -18,9 +18,10 @@ aliases:
   - The post-peak athlete
 related:
   - "[[becoming-a-morning-person]]"
+  - "[[the-dsm-and-mental-health-care]]"
 sources:
   - Haruki Murakami, What I Talk About When I Talk About Running
-slug:
+slug: the-privilege-of-decline
 ---
 
 In Haruki Murakami's book, *What I Talk About When I Talk About Running*, he reflects on the experience of the aging athlete: why continue running when he's past his athletic prime - when he'll never be faster or stronger than he was when he was younger? Why bother at all?
@@ -71,4 +72,5 @@ Increase the surface area of your discomfort: it will diffuse your identity, dis
 I don't have to worry about being good, which means I can do it for the love of the game, baby. I'm a mid alpine skier, slowly learning telemark. I've ice climbed and built anchors in the snow. Backpacking. CrossFit. Yoga. Hiking. Long stretches of physical laziness. Climbed tens of thousands of stairs.
 
 ## See also
-- [[becoming-a-morning-person]]
+- [[becoming-a-morning-person|Notes on becoming a morning person]]
+- [[the-dsm-and-mental-health-care|Field Note: The DSM & Mental Health Care]]

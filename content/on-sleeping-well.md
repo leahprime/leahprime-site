@@ -18,7 +18,7 @@ aliases:
 related:
   - "[[becoming-a-morning-person]]"
 sources: []
-slug:
+slug: on-sleeping-well
 ---
 
 I have done a lot of work to optimize sleep and rest. Left to my own devices, I tend towards biphasic sleep (sleep 3-4 hrs, awake 2-3 hrs, back to sleep for 2-3 hrs), which isn't conducive to the rhythms of conventional life.
@@ -125,7 +125,7 @@ Put another way: over time, the development of inertia around good sleep works i
 PS. At time of writing, the last two nights I ate large, carb-heavy, high-fat meals only a couple hours before going to bed. It sucked and felt bad (and I didn't sleep great!). Whatever. 'Tis the season. Let me fat in peace.
 
 ## See also
-- [[becoming-a-morning-person]]
+- [[becoming-a-morning-person|Notes on becoming a morning person]]
 
 
 [^1]: An electric blanket or heating pad is a useful tool to warm up, or soothe the nervous system. However, I've found sustained use (e.g., overnight while sleeping) to decrease my ability to thermoregulate: it makes me much more cold-sensitive.
