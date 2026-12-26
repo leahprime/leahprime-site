@@ -363,3 +363,42 @@ blockquote,
 .transclude {
   border-left-color: var(--lightgray);
 }
+
+// The box with a citation's source or a footnote, when you hover over it.
+#source-box {
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(26rem, calc(100vw - 2rem));
+  max-height: 40vh;
+  overflow: auto;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid color-mix(in srgb, var(--gray) 40%, transparent);
+  border-radius: 4px;
+  background: var(--light);
+  box-shadow: 0 4px 20px rgb(0 0 0 / 30%);
+  color: var(--darkgray);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+
+  &.shown {
+    opacity: 1;
+  }
+
+  p {
+    line-height: inherit;
+  }
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+}

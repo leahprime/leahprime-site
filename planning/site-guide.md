@@ -51,6 +51,7 @@ The order is: intro, Start here, New, Categories, Find me elsewhere, Friends. "F
 - Link to other pages by file name, with the title as the text: `[[on-sleeping-well|On sleeping well]]`.
 - Embed a post from X with `![](https://x.com/name/status/123)`, with nothing after the number.
 - Citations (`[@key]`) need an entry in `bibliography.bib`.
+- Hovering over a citation or a footnote number opens a small box with the source or note (`quartz/components/SourceBox.tsx`). Links to pages don't open anything (`enablePopovers` is off).
 
 ## Publishing
 

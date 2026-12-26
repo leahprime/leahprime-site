@@ -4,6 +4,7 @@ import { darkByDefault } from "./quartz/components/DarkByDefault"
 import { withCategory } from "./quartz/components/PostBreadcrumbs"
 import PostMeta from "./quartz/components/PostMeta"
 import SiteHeader from "./quartz/components/SiteHeader"
+import SourceBox from "./quartz/components/SourceBox"
 import type { QuartzComponentConstructor } from "./quartz/components/types"
 
 const config = await loadQuartzConfig()
@@ -32,7 +33,8 @@ export const layout = await loadQuartzLayout({})
 
 // The row of links at the top of every page (see quartz/components/SiteHeader.tsx).
 layout.defaults.header = [SiteHeader(), ...(layout.defaults.header ?? [])]
-// The date and tags under a post's title (see quartz/components/PostMeta.tsx).
-layout.defaults.beforeBody = [...(layout.defaults.beforeBody ?? []), PostMeta()]
+// The date and tags under a post's title (see quartz/components/PostMeta.tsx), and the box that
+// shows a citation's source on hover (see quartz/components/SourceBox.tsx).
+layout.defaults.beforeBody = [...(layout.defaults.beforeBody ?? []), PostMeta(), SourceBox()]
 // The not-found page has a bare layout by default, with no header.
 layout.byPageType["404"] = { ...layout.byPageType["404"], frame: "default" }
