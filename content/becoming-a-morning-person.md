@@ -77,7 +77,7 @@ I suspect this ego attachment is lingering resentment from four years of high sc
 * I decided I wanted to be a Person Who Got Shit Done, because I've always admired the attitude, discipline, and capability exhibited by early-morning people: I thought they possessed some *sine qua non* quality that was fundamentally out of my reach. It wasn't. I just had to kill the sleep-late story about myself.
 
 ## See also
-- [[on-sleeping-well|Field Note: On sleeping well]]
+- [[on-sleeping-well|On sleeping well]]
 - [[the-privilege-of-decline|The privilege of decline: navigating the meaning crisis in the age of AI]]
 
 [^1]: A close friend once told me he asks himself, "What would a person who loved himself do?" 

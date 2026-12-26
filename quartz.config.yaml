@@ -246,6 +246,7 @@ plugins:
     options:
       includeAll: false
       includedProperties:
+        - form
         - description
         - published
         - tags

@@ -1,6 +1,6 @@
 ---
 type: leahpri-post
-title: "Field Note: On sleeping well"
+title: "On sleeping well"
 description: A review of specific actions for sleep hygiene; the role of nervous system and executive dysfunction in restful sleep; general personal thoughts
 form: field-note
 status: posted

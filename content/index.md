@@ -14,8 +14,8 @@ I'm always happy to connect with people doing interesting things. You can email 
 
 ## Field Notes
 
-- [[the-dsm-and-mental-health-care|Field Note: The DSM & Mental Health Care]] *(Dec 26, 2026)*
-- [[on-sleeping-well|Field Note: On sleeping well]] *(Dec 24, 2026)*
+- [[the-dsm-and-mental-health-care|The DSM & Mental Health Care]] *(Dec 26, 2026)*
+- [[on-sleeping-well|On sleeping well]] *(Dec 24, 2026)*
 
 ## Reflections
 
