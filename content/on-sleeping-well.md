@@ -1,6 +1,6 @@
 ---
 type: leahpri-post
-title: "On sleeping well"
+title: On sleeping well
 description: A review of specific actions for sleep hygiene; the role of nervous system and executive dysfunction in restful sleep; general personal thoughts
 form: field-note
 status: posted
@@ -127,7 +127,6 @@ PS. At time of writing, the last two nights I ate large, carb-heavy, high-fat me
 ## See also
 - [[becoming-a-morning-person|Notes on becoming a morning person]]
 
-
 [^1]: An electric blanket or heating pad is a useful tool to warm up, or soothe the nervous system. However, I've found sustained use (e.g., overnight while sleeping) to decrease my ability to thermoregulate: it makes me much more cold-sensitive.
 
 [^2]: As an inveterate bath girlie, I'm not confident Epsom salt makes an appreciable difference, but it's inexpensive and helps with post-gym/training soreness. A nighttime bath warms the body, and the post-bath cool-down helps trigger sleep readiness. It also helps with nervous system regulation. 
@@ -136,4 +135,4 @@ PS. At time of writing, the last two nights I ate large, carb-heavy, high-fat me
 
 [^4]: Watch for GI distress(!); titrate up in dosage. Inoffensive powder mixed in water, vaguely sweet. Helpful for anxiety and stress. I'm not a doctor; ask your medical provider about contraindications. 
 
-[^5]: I've been wearing a Garmin Fenix 7 for ~3 years, almost 24/7. Previously, I wore a Whoop. They are comparable devices. Oura rings also capture this data. You do you. 
+[^5]: I've been wearing a Garmin Fenix 7 for ~3 years, almost 24/7. Previously, I wore a Whoop. They are comparable devices. Oura rings also capture this data. You do you.

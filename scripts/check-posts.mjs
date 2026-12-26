@@ -77,7 +77,7 @@ for (const file of files) {
   for (const key of ["created", "modified", "published"]) {
     if (props[key] && !isDate(props[key])) add(`${key} should be a real date as YYYY-MM-DD`)
   }
-  if (/<!--/.test(prose)) add("still has a template comment (<!-- -->)")
+  if (/<!--|%%/.test(prose)) add("still has a template comment (<!-- --> or %%)")
   if (/\{\{.*?\}\}/.test(raw)) add("still has a template placeholder ({{ }})")
   if (/Quotation, if any/.test(prose)) add("still has the template's epigraph")
   if (/^#{1,6}[ \t]*$/m.test(prose)) add("has an empty heading")

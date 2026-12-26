@@ -84,4 +84,4 @@ I suspect this ego attachment is lingering resentment from four years of high sc
 
 [^2]: After I shared a version of this note [on Twitter](https://x.com/leahprime/status/2135350598526521620), another [friend commented](https://x.com/Brewerblogs/status/2135651459987583326): "The most useful input I ever got on quitting smoking nicotine was to release the story of 'I'm quitting smoking' & transition to 'I don't smoke' as soon as possible. That's the work, IMO."
 
-[^3]: A toolkit of different theories of mind (or, as discussed elsewhere, "ways of looking") is valuable for (1) self-coaching, and also (2) not getting caught and destroyed by adherence to inflexible or limited-utility models of knowledge and reality. 
+[^3]: A toolkit of different theories of mind (or, as discussed elsewhere, "ways of looking") is valuable for (1) self-coaching, and also (2) not getting caught and destroyed by adherence to inflexible or limited-utility models of knowledge and reality.

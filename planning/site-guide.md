@@ -49,10 +49,24 @@ The order is: intro, Start here, New, Categories, Find me elsewhere, Friends. "F
 
 ## Publishing
 
-1. Copy the finished piece into `content/`, named with its slug. Take out the template comments and any "Field Note - " in the title, and point links at site file names.
-2. Set `status: posted` and `published`.
-3. Run `node scripts/check-posts.mjs`.
-4. Add it to Published in `planning/planning.md`.
-5. Commit, then push `v5`. The site updates in about two minutes.
+Posts are written and edited in Obsidian, never in `content/`. The publish script remakes the site copy each time, so edits made here would be lost. Pages (`type: page`) are edited here.
 
-Pushing runs the check and a test build first, and stops if either finds a problem. To turn that on for a new computer, run `git config core.hooksPath .githooks` once.
+1. Run `node scripts/publish.mjs "Post title"`. It takes out template comments and the "Field Note - " in the title, points links at site pages, builds "See also" from `related`, and fills in `status`, `published` and `slug` in the Obsidian note. If anything breaks the rules above, it lists the problems and changes nothing.
+2. Look over the change, commit, and push `v5`. The site updates in about two minutes.
+
+- `--all` updates every post marked `posted`.
+- `--revised` also sets `modified` to today, for a meaningful revision.
+- `--dry-run` says what would happen and changes nothing.
+
+Pushing runs `scripts/check-posts.mjs` and a test build first, and stops if either finds a problem.
+
+Ideas, drafts and what's been published are tracked in Obsidian, not here.
+
+## Setting up a new computer
+
+- `git config core.hooksPath .githooks` turns on the check before each push.
+- `git config site.vault "/path/to/the/posts/folder"` tells the publish script where the posts are.
+
+## Caching
+
+`content/_headers` lets browsers keep scripts and styles for a week. Their file names change with their contents, so updates still show right away.
