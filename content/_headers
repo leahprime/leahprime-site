@@ -4,22 +4,24 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
 
 # Scripts and styles whose names change with their contents: browsers can keep
-# them for a week. Pages aren't listed, so they still update right away. Keep
-# these patterns from overlapping, or Cloudflare joins their values.
+# them for five minutes, then ask if they changed. Not longer: for a minute or two
+# after a push some of them are "not found", and browsers keep that answer just as
+# long. Pages aren't listed, so they still update right away. Keep these patterns
+# from overlapping, or Cloudflare joins their values.
 /component-*.css
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=300
 
 /index-*.css
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=300
 
 /postscript-*.js
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=300
 
 /prescript-*.js
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=300
 
 /static/resource-*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=300
 
 /static/scripts/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=300

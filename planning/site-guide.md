@@ -75,7 +75,7 @@ Ideas, drafts and what's been published are tracked in Obsidian, not here.
 
 ## Caching
 
-`content/_headers` lets browsers keep scripts and styles for a week. Their file names change with their contents, so updates still show right away.
+`content/_headers` lets browsers keep scripts and styles for five minutes. Not longer: right after a push, some files are briefly "not found", and browsers remember that for just as long.
 
 ## Colors
 
