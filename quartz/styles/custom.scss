@@ -3,7 +3,7 @@
 // put your custom CSS here!
 
 // Hide the date and reading time under page titles. Posts show their
-// publication date in the properties table instead.
+// publication date in the lines under the title instead (.post-meta).
 .content-meta {
   display: none;
 }
@@ -247,5 +247,29 @@
   // The page you're on.
   .breadcrumb-element:last-child a {
     color: var(--darkgray);
+  }
+}
+
+// Under a post's title: the description, then the date and tags in small, light type.
+.post-meta {
+  margin: 0.5rem 0 2rem;
+
+  p {
+    margin: 0;
+  }
+
+  .post-description {
+    font-style: italic;
+  }
+
+  .post-details {
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+
+    &,
+    a {
+      font-weight: 300;
+    }
   }
 }

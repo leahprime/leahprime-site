@@ -1,6 +1,7 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import { componentRegistry } from "./quartz/components/registry"
 import { withCategory } from "./quartz/components/PostBreadcrumbs"
+import PostMeta from "./quartz/components/PostMeta"
 import SiteHeader from "./quartz/components/SiteHeader"
 import type { QuartzComponentConstructor } from "./quartz/components/types"
 
@@ -22,5 +23,7 @@ export const layout = await loadQuartzLayout({})
 
 // The row of links at the top of every page (see quartz/components/SiteHeader.tsx).
 layout.defaults.header = [SiteHeader(), ...(layout.defaults.header ?? [])]
+// The description, date and tags under a post's title (see quartz/components/PostMeta.tsx).
+layout.defaults.beforeBody = [...(layout.defaults.beforeBody ?? []), PostMeta()]
 // The not-found page has a bare layout by default, with no header.
 layout.byPageType["404"] = { ...layout.byPageType["404"], frame: "default" }

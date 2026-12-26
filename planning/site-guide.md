@@ -17,7 +17,8 @@ Every post has one category, set by `form`. Its category page and the homepage p
 
 - Titles and headings are in sentence case: capitalize the first word and names only, like "The DSM & mental health care". Category names (Field Notes, Reflections, Essays, Reviews) keep their capitals.
 - Headings don't end with a colon.
-- Titles don't mention the category. It shows in the breadcrumbs (Leah (Prime) > Writing > Field Notes > Title, in small, light type, from `quartz/components/PostBreadcrumbs.tsx`) and as `form` in the Properties box.
+- Titles don't mention the category. It shows in the breadcrumbs (Leah (Prime) > Writing > Field Notes > Title, in small, light type, from `quartz/components/PostBreadcrumbs.tsx`).
+- Under the title, posts show the description in italics, then the date and tags in small, light type (`quartz/components/PostMeta.tsx`). The properties box is off.
 - The file name is the web address: lowercase with hyphens, the same as `slug`.
 - All pages sit directly in `content/`, not in category folders, so changing a post's category never breaks its link.
 
