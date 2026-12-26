@@ -8,8 +8,8 @@
 //   --revised   also set `modified` to today (for a meaningful revision)
 //
 // Obsidian is the only place posts are edited: this rewrites the site copy each
-// time. In the Obsidian note it fills in status, published and slug, and nothing
-// else. It doesn't commit or push.
+// time. In the Obsidian note it fills in status, published, slug and words (the
+// word count), and nothing else. It doesn't commit or push.
 //
 // It needs to know where the posts folder is, once per computer:
 //   git config site.vault "/path/to/vault/Leahpri.me"
@@ -133,6 +133,19 @@ const setProp = (fm, name, value) => {
   return line.test(fm) ? fm.replace(line, () => `${name}: ${value}`) : `${fm}\n${name}: ${value}`
 }
 
+// Counts the words a reader sees: headings, text and footnotes, but not comments,
+// embeds, web addresses or the See also list.
+const countWords = (body) =>
+  body
+    .replace(/<!--[\s\S]*?-->|%%[\s\S]*?%%/g, " ")
+    .replace(/^## See also[ \t]*\n(?:[ \t]*\n|[-*](?:[ \t].*)?(?:\n|$))*/m, "")
+    .replace(/!\[\[[^\]]*\]\]|!\[[^\]]*\]\([^)]*\)/g, " ")
+    .replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1")
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/\[\^[^\]]+\]:?|\[@[^\]]+\]|https?:\/\/\S+/g, " ")
+    .split(/\s+/)
+    .filter((w) => /[\p{L}\p{N}]/u.test(w)).length
+
 const results = chosen.map((post) => {
   // The Obsidian note: fill in what publishing decides.
   let fm = post.fm
@@ -140,10 +153,11 @@ const results = chosen.map((post) => {
   if (!post.props.published) fm = setProp(fm, "published", today)
   if (!post.props.slug) fm = setProp(fm, "slug", post.slug)
   if (flags.has("--revised")) fm = setProp(fm, "modified", today)
-  const note = `---\n${fm}\n---\n${post.body}`
+  const note = `---\n${setProp(fm, "words", countWords(post.body))}\n---\n${post.body}`
 
   // The site copy.
   const siteFm = fm
+    .replace(/\nwords:.*$/m, "") // only for the word goal in Obsidian
     .replace(/^title:.*$/m, (l) => l.replace(/^(title:\s*["']?)Field Note\s*[-:–]\s*/i, "$1"))
     .replace(/^related:.*(?:\n[ \t]+-.*)*/m, (block) =>
       block.replace(/\[\[([^\]]+)\]\]/g, (_, l) => `[[${siteLink(l, post, false)}]]`),

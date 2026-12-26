@@ -51,7 +51,7 @@ The order is: intro, Start here, New, Categories, Find me elsewhere, Friends. "F
 
 Posts are written and edited in Obsidian, never in `content/`. The publish script remakes the site copy each time, so edits made here would be lost. Pages (`type: page`) are edited here.
 
-1. Run `node scripts/publish.mjs "Post title"`. It takes out template comments and the "Field Note - " in the title, points links at site pages, builds "See also" from `related`, and fills in `status`, `published` and `slug` in the Obsidian note. If anything breaks the rules above, it lists the problems and changes nothing.
+1. Run `node scripts/publish.mjs "Post title"`. It takes out template comments and the "Field Note - " in the title, points links at site pages, builds "See also" from `related`, and fills in `status`, `published`, `slug` and `words` (the word count) in the Obsidian note. If anything breaks the rules above, it lists the problems and changes nothing.
 2. Look over the change, commit, and push `v5`. The site updates in about two minutes.
 
 - `--all` updates every post marked `posted`.
