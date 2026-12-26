@@ -9,26 +9,33 @@ export const CATEGORY_PAGES: Record<string, FullSlug> = {
   review: "reviews" as FullSlug,
 }
 
+const HOME = "Leah (Prime)"
+
 /**
- * Wraps the breadcrumbs plugin so posts show their category: Home ❯ Field Notes ❯ Title.
- * Posts all sit directly in content/, so the plugin can't tell which category they're in.
- * Every other page keeps the plugin's own breadcrumbs.
+ * Wraps the breadcrumbs plugin so posts and category pages show where they belong:
+ * Leah (Prime) > Writing > Field Notes > Title. Every page sits directly in content/, so the
+ * plugin can't tell. Every other page keeps the plugin's own breadcrumbs.
  */
 export const withCategory =
   (original: QuartzComponentConstructor<any>): QuartzComponentConstructor<any> =>
   (opts) => {
-    const Original = original(opts)
+    const Original = original({ ...opts, rootName: HOME, spacerSymbol: ">" })
     const PostBreadcrumbs: QuartzComponent = (props: QuartzComponentProps) => {
       const { fileData, allFiles, displayClass } = props
       const { type, form, title } = (fileData.frontmatter ?? {}) as Record<string, unknown>
-      const page = type === "leahpri-post" ? CATEGORY_PAGES[String(form)] : undefined
-      const category = page && allFiles.find((f) => f.slug === page)
-      if (!page || !category) return <Original {...props} />
-
       const slug = fileData.slug!
+      const category = type === "leahpri-post" ? CATEGORY_PAGES[String(form)] : undefined
+      if (!category && !Object.values(CATEGORY_PAGES).includes(slug)) return <Original {...props} />
+
+      const parents = ["writing" as FullSlug, category].flatMap((page) => {
+        const file = page && allFiles.find((f) => f.slug === page)
+        return file
+          ? [{ name: file.frontmatter?.title ?? page, href: resolveRelative(slug, page) }]
+          : []
+      })
       const crumbs = [
-        { name: "Home", href: resolveRelative(slug, "index" as FullSlug) },
-        { name: category.frontmatter?.title ?? page, href: resolveRelative(slug, page) },
+        { name: HOME, href: resolveRelative(slug, "index" as FullSlug) },
+        ...parents,
         { name: String(title), href: "" },
       ]
       return (
@@ -36,7 +43,7 @@ export const withCategory =
           {crumbs.map(({ name, href }, i) => (
             <div class="breadcrumb-element">
               <a href={href}>{name}</a>
-              {i < crumbs.length - 1 && <p> ❯ </p>}
+              {i < crumbs.length - 1 && <p>{" > "}</p>}
             </div>
           ))}
         </nav>

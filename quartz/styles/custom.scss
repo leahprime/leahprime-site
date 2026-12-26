@@ -221,3 +221,31 @@
     }
   }
 }
+
+// Breadcrumbs: small and light, so the page title stands out. They read as one line of text,
+// so a long title wraps like a sentence.
+.breadcrumb-container {
+  display: block;
+  font-size: 0.85rem;
+  line-height: 1.4;
+
+  .breadcrumb-element,
+  .breadcrumb-element p {
+    display: inline;
+  }
+
+  .breadcrumb-element p {
+    margin: 0 0.3rem;
+    color: var(--gray);
+  }
+
+  a,
+  p {
+    font-weight: 300;
+  }
+
+  // The page you're on.
+  .breadcrumb-element:last-child a {
+    color: var(--darkgray);
+  }
+}

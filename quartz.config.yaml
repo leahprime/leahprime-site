@@ -18,7 +18,10 @@ configuration:
     cdnCaching: true
     typography:
       header: Schibsted Grotesk
-      body: Source Sans Pro
+      body:
+        name: Source Sans Pro
+        weights: [300, 400, 600]
+        includeItalic: true
       code: IBM Plex Mono
     colors:
       lightMode:
