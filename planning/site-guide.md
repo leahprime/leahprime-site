@@ -43,7 +43,7 @@ Other pages (home, About, category pages) use `type: page` and need a `title` an
 
 ## Homepage
 
-The order is: intro, Start here, New, Categories, Find me elsewhere, Friends. "Find me elsewhere" is kept on the About page (`me.md`), and the homepage shows a copy, so edit it there. Graph view and the Explorer are off across the site; New, the category pages and search do that job.
+The order is: intro, Start here, New, Categories, Find me elsewhere, Friends. "Find me elsewhere" is kept on the About page (`me.md`), and the homepage shows a copy, so edit it there. Every page has the same header and no left pane: my name (home), then Me, Writing, Friends, Links and Substack, then search and dark mode. The links are a list in `quartz/components/SiteHeader.tsx`. Links shows up once `content/links.md` exists. Writing (`writing.md`) lists every post by category; add Reviews to it when the first review is published. Graph view and the Explorer are off.
 
 ## Links and embeds
 

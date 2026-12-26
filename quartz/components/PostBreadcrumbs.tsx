@@ -2,7 +2,7 @@ import { FullSlug, resolveRelative } from "../util/path"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 
 // leahpri.me: each post's category page, by the post's `form` property.
-const CATEGORY_PAGES: Record<string, FullSlug> = {
+export const CATEGORY_PAGES: Record<string, FullSlug> = {
   "field-note": "field-notes" as FullSlug,
   reflection: "reflections" as FullSlug,
   essay: "essays" as FullSlug,

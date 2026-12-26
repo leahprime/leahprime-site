@@ -121,3 +121,103 @@
     display: none;
   }
 }
+
+// No left pane: links are in the header instead. On wide screens its column stays empty, so
+// the text sits in the middle of the page.
+.page > #quartz-body {
+  .sidebar.left {
+    @media all and not ($desktop) {
+      display: none;
+    }
+  }
+
+  @media all and ($tablet) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "grid-header" "grid-center" "grid-sidebar-right" "grid-footer";
+  }
+
+  .page-header {
+    margin-top: 1.5rem;
+  }
+}
+
+// The header: my name (home), a row of boxed links, then search and dark mode.
+.page-header > header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 3rem;
+
+  .site-nav {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  a {
+    font-family: var(--headerFont);
+    white-space: nowrap;
+  }
+
+  .site-name {
+    font-size: 1.3rem;
+    font-weight: $boldWeight;
+  }
+
+  .site-links {
+    display: flex;
+    flex: 1;
+    gap: 3px;
+
+    a {
+      flex: auto;
+      padding: 0.3rem 0.5rem;
+      border: 1px dotted var(--gray);
+      color: var(--darkgray);
+      font-size: 0.9rem;
+      font-weight: $semiBoldWeight;
+      text-align: center;
+
+      &:hover,
+      &[aria-current] {
+        border-style: solid;
+        color: var(--secondary);
+      }
+    }
+  }
+
+  .search {
+    min-width: 0;
+
+    .search-button {
+      padding: 0;
+      border: 0;
+
+      > p {
+        display: none;
+      }
+    }
+  }
+
+  @media all and ($mobile) {
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+
+    .site-nav {
+      display: contents;
+    }
+
+    .site-name {
+      flex: 1;
+    }
+
+    .site-links {
+      display: grid;
+      flex: 0 0 100%;
+      grid-auto-flow: column;
+      grid-auto-columns: 1fr;
+      order: 1;
+    }
+  }
+}
