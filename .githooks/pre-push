@@ -1,0 +1,23 @@
+#!/bin/sh
+# Pushing publishes the site, so check the commits being pushed first: the post
+# rules (scripts/check-posts.mjs), then a full test build. A problem in either
+# stops the push. Turn this on once per computer with:
+#   git config core.hooksPath .githooks
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+while read -r _ sha _ _; do
+  case "$sha" in *[!0]*) ;; *) continue ;; esac # deleting a branch
+  tmp=$(mktemp -d) || exit 1
+  trap 'rm -rf "$tmp"' EXIT
+  git archive "$sha" content bibliography.bib | tar -x -C "$tmp" || exit 1
+
+  node scripts/check-posts.mjs "$tmp/content" || exit 1
+
+  if ! npx quartz build -d "$tmp/content" -o "$tmp/public" >"$tmp/build.log" 2>&1; then
+    echo "The test build failed, so nothing was pushed:" >&2
+    tail -20 "$tmp/build.log" >&2
+    exit 1
+  fi
+  echo "Test build worked."
+  rm -rf "$tmp"
+done
