@@ -14,7 +14,7 @@ I'm always happy to connect with people doing interesting things. You can email 
 
 ## Notes
 
-- [[on-sleeping-well|On sleeping well]] *(Dec 24, 2026)*
+- [[on-sleeping-well|Field Note: On sleeping well]] *(Dec 24, 2026)*
 - [[the-privilege-of-decline|The privilege of decline: navigating the meaning crisis in the age of AI]] *(Dec 24, 2026)*
 - [[becoming-a-morning-person|Notes on becoming a morning person]] *(Dec 23, 2026)*
 
