@@ -1,4 +1,5 @@
 ---
+type: page
 title: Leah (Prime)
 description: The personal site of Leah Prime, the name I use online to tweet, write, podcast, and livestream.
 quartz-properties: false
@@ -12,22 +13,47 @@ I'm always happy to connect with people doing interesting things. You can email 
 
 - [[me|Who is Leah (Prime)?]]
 
-## Field Notes
+## New
 
-- [[the-dsm-and-mental-health-care|The DSM & Mental Health Care]] *(Dec 26, 2026)*
-- [[on-sleeping-well|On sleeping well]] *(Dec 24, 2026)*
+<div class="new-posts">
 
-## Reflections
+```base
+filters:
+  and:
+    - type == "leahpri-post"
+    - status == "posted"
+formulas:
+  post: link(file, title)
+  date: published.format("MMM D, YYYY")
+views:
+  - type: list
+    name: New
+    limit: 10
+    order: [formula.post, formula.date]
+    sort:
+      - property: published
+        direction: DESC
+      - property: title
+        direction: ASC
+```
 
-- [[becoming-a-morning-person|Notes on becoming a morning person]] *(Dec 23, 2026)*
+</div>
 
-## Essays
+## Categories
 
-- [[the-privilege-of-decline|The privilege of decline: navigating the meaning crisis in the age of AI]] *(Dec 24, 2026)*
+<div class="categories">
+
+- [[field-notes|Field Notes]]
+- [[reflections|Reflections]]
+- [[essays|Essays]]
+- [[reviews|Reviews]]
+
+</div>
 
 ## Find me elsewhere:
 
-- Podcasts
-  - *Mystery School Rejects* on [Spotify](https://open.spotify.com/show/1EN8YYs0eVHZ72Eb9PVQzw?) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/mystery-school-rejects/id6847121514) with my cohosts [Steff](https://moonandmouth.substack.com/) and [Garett](https://portalogy.substack.com/)
-- Writing: [Substack](https://leahprime.substack.com/)
-- Twitter: [@leahprime](https://www.x.com/leahprime)
+![[me#^elsewhere]]
+
+## Friends
+
+- [enantiomer](https://enantiomer.org/)

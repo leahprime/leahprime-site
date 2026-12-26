@@ -7,3 +7,106 @@
 .content-meta {
   display: none;
 }
+
+// No Explorer on the homepage: New and Categories do that job there.
+body[data-slug="index"] .explorer {
+  display: none;
+}
+
+// Post lists (the ```base blocks on the homepage and category pages): plain
+// bullets, with the publication date in small italics after each link.
+.bases-inline {
+  .bases-view-meta,
+  .bases-list-separator,
+  .list-bullet {
+    display: none;
+  }
+
+  .bases-list-group-list {
+    display: block;
+    margin: 1rem 0;
+    padding-left: 2.5rem;
+    line-height: 1.6rem;
+  }
+
+  .bases-list-item {
+    display: list-item;
+    list-style: disc;
+    padding: 0;
+    break-inside: avoid;
+  }
+
+  .bases-list-item-properties {
+    display: block;
+  }
+
+  .bases-list-property {
+    display: inline;
+  }
+
+  .bases-list-property:last-child {
+    font-size: smaller;
+    font-style: italic;
+    white-space: nowrap;
+    margin-left: 0.25em;
+  }
+
+  // An empty list says "None yet." instead of "No data found."
+  .bases-empty {
+    border: 0;
+    padding: 0;
+    background: none;
+    text-align: left;
+    margin: 1rem 0;
+    font-size: 0;
+
+    &::after {
+      content: "None yet.";
+      font-size: 1rem;
+    }
+  }
+}
+
+// Two columns on the homepage (one on phones).
+.new-posts .bases-list-group-list,
+.categories ul {
+  columns: 2;
+  column-gap: 2rem;
+
+  @media all and ($mobile) {
+    columns: 1;
+  }
+}
+
+.new-posts .bases-list-group-list {
+  margin: 0;
+}
+
+.categories li {
+  break-inside: avoid;
+}
+
+// New shows the latest 10 posts: start the second column after the fifth,
+// even if titles wrap.
+.new-posts .bases-list-item:nth-child(5) {
+  break-after: column;
+
+  @media all and ($mobile) {
+    break-after: auto;
+  }
+}
+
+// Embedded sections (Find me elsewhere on the homepage) look like normal text.
+.page article .transclude {
+  border: 0;
+  margin: 0;
+  padding: 0;
+
+  ul {
+    padding-left: 2.5rem;
+  }
+
+  .transclude-src {
+    display: none;
+  }
+}

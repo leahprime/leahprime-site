@@ -1,10 +1,13 @@
 ---
+type: page
 title: Who is Leah (Prime)?
+description: "Leah Prime is the name I use online to tweet, write, podcast, and livestream."
+status: posted
 tags:
   - meta
 created: 2026-12-17
 modified: 2026-12-17
-status: in progress
+published: 2026-12-17
 quartz-properties: false
 ---
 
@@ -26,3 +29,5 @@ quartz-properties: false
   - *Mystery School Rejects* on [Spotify](https://open.spotify.com/show/1EN8YYs0eVHZ72Eb9PVQzw?) and [Apple Podcasts](https://podcasts.apple.com/us/podcast/mystery-school-rejects/id6847121514) with my cohosts [Steff](https://moonandmouth.substack.com/) and [Garett](https://portalogy.substack.com/)
 - Writing: [Substack](https://leahprime.substack.com/)
 - Twitter: [@leahprime](https://www.x.com/leahprime)
+
+^elsewhere
