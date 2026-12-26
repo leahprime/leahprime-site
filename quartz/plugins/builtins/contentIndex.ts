@@ -307,6 +307,19 @@ export function serializeContentIndex(idx: ContentIndexMap): string {
   return JSON.stringify(simplified)
 }
 
+/**
+ * leahpri.me: the feed lists posts only (`type: leahpri-post`), not the homepage, About or
+ * category pages. Those stay in search and the sitemap. A site with no posts keeps every page.
+ */
+export function postsOnly(idx: ContentIndexMap, content: ProcessedContent[]): ContentIndexMap {
+  const posts = new Set(
+    content
+      .filter(([, file]) => file.data?.frontmatter?.type === "leahpri-post")
+      .map(([, file]) => file.data.slug as FullSlug),
+  )
+  return posts.size > 0 ? new Map(Array.from(idx).filter(([slug]) => posts.has(slug))) : idx
+}
+
 export const ContentIndex: QuartzEmitterPlugin<ContentIndexConfig> = (userOpts) => {
   const opts = { ...contentIndexDefaults, ...userOpts }
   const emitAll = async (ctx: BuildCtx, content: ProcessedContent[]): Promise<FilePath[]> => {
@@ -324,7 +337,7 @@ export const ContentIndex: QuartzEmitterPlugin<ContentIndexConfig> = (userOpts) 
           ctx,
           opts.rssSlug ?? "index",
           ".xml",
-          generateRSSFeed(cfg, index, opts.rssLimit),
+          generateRSSFeed(cfg, postsOnly(index, content), opts.rssLimit),
         ),
       )
     }
