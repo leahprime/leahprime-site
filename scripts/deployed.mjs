@@ -37,7 +37,7 @@ while (true) {
     '[.check_runs[] | select(.name | startswith("Workers Builds")) | {status, conclusion}][0]',
   )
   if (found.status !== 0) stop(`Can't ask GitHub about the deploy: ${found.stderr.trim()}`)
-  build = JSON.parse(found.stdout || "null")
+  build = JSON.parse(found.stdout.trim() || "null") // empty until the build starts
   if (build?.status === "completed") break
   if (Date.now() - start > LIMIT)
     stop("The deploy hasn't finished. Check the Cloudflare dashboard.")
