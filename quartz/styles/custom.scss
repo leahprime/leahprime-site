@@ -302,8 +302,9 @@
 }
 
 // The neon accent (--tertiary) is rare: the halo around my name, the section you're in, footnote
-// numbers, and the glow around links. Links use the same halo as my name, only fainter: 10% at
-// rest and 30% when you hover. Their text stays light, so the glow is what changes.
+// numbers, the line beside quotes, and the glow around links. Links use the same halo as my name,
+// only fainter: 10% at rest and 30% when you hover. Their text stays light, so the glow is what
+// changes.
 @function halo($near, $far) {
   @return 0 0 6px color-mix(in srgb, var(--tertiary) $near, transparent),
     0 0 20px color-mix(in srgb, var(--tertiary) $far, transparent);
@@ -314,11 +315,15 @@
   --link-glow: #{halo(10%, 10%)};
   --link-glow-hover: #{halo(30%, 30%)};
   --line-glow: #{halo(30%, 30%)};
+  --quote-glow: #{halo(40%, 40%)};
 }
 
 :root[saved-theme="dark"] {
   --name-glow: #{halo(80%, 70%)};
   --line-glow: #{halo(80%, 70%)};
+  --quote-glow:
+    0 0 8px 1px color-mix(in srgb, var(--tertiary) 70%, transparent),
+    0 0 22px 3px color-mix(in srgb, var(--tertiary) 40%, transparent);
 }
 
 a {
@@ -347,6 +352,7 @@ a {
     --link-glow: none;
     --link-glow-hover: none;
     --line-glow: none;
+    --quote-glow: none;
   }
 
   article a {
@@ -358,10 +364,33 @@ article a.footnote-link {
   color: var(--tertiary);
 }
 
-// The bar beside quotes isn't a link, so it isn't lilac.
-blockquote,
 .transclude {
   border-left-color: var(--lightgray);
+}
+
+// The line beside quotes is solid neon, with a brighter halo than links have. It's drawn on top
+// of a clear border, so only the line glows and not the whole quote.
+blockquote {
+  position: relative;
+  border-left-color: transparent;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -3px;
+    width: 3px;
+    border-radius: 2px;
+    background: var(--tertiary);
+    box-shadow: var(--quote-glow);
+  }
+}
+
+// Quartz removes the space under anything in a list item. Give quotes theirs back, so the line
+// doesn't run into the next item.
+.page article li > blockquote {
+  margin-bottom: 1rem;
 }
 
 // The box with a citation's source or a footnote, when you hover over it.
