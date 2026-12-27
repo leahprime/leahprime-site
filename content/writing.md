@@ -3,6 +3,7 @@ type: page
 title: Writing
 description: Field notes, reflections, and essays.
 quartz-properties: false
+enableToc: false
 ---
 
 ## [[field-notes|Field notes]]

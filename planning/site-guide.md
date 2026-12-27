@@ -33,7 +33,7 @@ Posts use `type: leahpri-post` and these properties, in this order: `type`, `tit
 - Lists have one item per line.
 - `related` lists other posts, and "See also" at the end shows the same ones. Leave out "See also" if there are none.
 
-Other pages (home, About, category pages) use `type: page` and need a `title` and `description`.
+Other pages (home, About, category pages) use `type: page` and need a `title` and `description`. Pages with headings also get `enableToc: false`: the table of contents is only for posts.
 
 ## Post lists
 

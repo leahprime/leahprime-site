@@ -3,6 +3,7 @@ type: page
 title: Leah (Prime)
 description: The personal site of Leah Prime, the name I use online to tweet, write, podcast, and livestream.
 quartz-properties: false
+enableToc: false
 ---
 
 Hi, I'm [Leah (Prime)](https://x.com/leahprime). This is where I put longer-form writing, including notes, essays, reviews, and thoughts. It is a work-in-progress.
