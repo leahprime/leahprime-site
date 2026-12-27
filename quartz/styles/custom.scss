@@ -497,6 +497,24 @@ article:has(.callout[data-callout-metadata="side"]) {
   }
 }
 
+// Footnotes have one line above their heading. Quartz adds another below it.
+.footnotes > hr {
+  display: none;
+}
+
+// The reference list at the end of a post. The first line of each source sticks out, so authors are
+// easy to scan. Its web addresses are long, so they aren't bold like other links.
+.references .csl-entry {
+  margin: 0 0 0.7rem;
+  padding-left: 1.6rem;
+  overflow-wrap: anywhere;
+  text-indent: -1.6rem;
+
+  a {
+    font-weight: 400;
+  }
+}
+
 // The box with a citation's source or a footnote, when you hover over it.
 #source-box {
   position: fixed;

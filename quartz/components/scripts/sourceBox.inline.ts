@@ -13,29 +13,7 @@ function contentsFor(link: HTMLAnchorElement) {
   const copy = source.cloneNode(true) as HTMLElement
   copy.querySelectorAll("[data-footnote-backref]").forEach((el) => el.remove())
   copy.querySelectorAll("[id]").forEach((el) => el.removeAttribute("id"))
-  linkAddresses(copy)
   return [...copy.childNodes]
-}
-
-// The reference list has web addresses as plain text. Make them links.
-function linkAddresses(el: HTMLElement) {
-  const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
-  const texts: Text[] = []
-  while (walker.nextNode()) texts.push(walker.currentNode as Text)
-  for (const text of texts) {
-    if (text.parentElement?.closest("a")) continue
-    const parts = text.data.split(/(https?:\/\/\S*[^\s.,;)])/)
-    if (parts.length === 1) continue
-    text.replaceWith(
-      ...parts.map((part, i) => {
-        if (i % 2 === 0) return part
-        const a = document.createElement("a")
-        a.href = a.textContent = part
-        a.className = "external"
-        return a
-      }),
-    )
-  }
 }
 
 async function show(link: HTMLAnchorElement) {

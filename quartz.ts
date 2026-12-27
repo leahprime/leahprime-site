@@ -6,8 +6,13 @@ import PostMeta from "./quartz/components/PostMeta"
 import SiteHeader from "./quartz/components/SiteHeader"
 import SourceBox from "./quartz/components/SourceBox"
 import type { QuartzComponentConstructor } from "./quartz/components/types"
+import { ReferenceList } from "./quartz/plugins/referenceList"
 
 const config = await loadQuartzConfig()
+
+// The heading and links in the reference list (see quartz/plugins/referenceList.ts). It goes last,
+// after the citations plugin has made the list.
+config.plugins.transformers.push(ReferenceList())
 
 // Show each post's category in its breadcrumbs (see quartz/components/PostBreadcrumbs.tsx).
 const breadcrumbs = [...componentRegistry.getAll()].filter(([name]) => /breadcrumbs$/i.test(name))
