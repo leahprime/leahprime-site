@@ -85,8 +85,10 @@ Ideas, drafts and what's been published are tracked in Obsidian, not here.
 Dark gray background (not near-black, so white text isn't harsh), soft white text, pink-lilac links, and one neon violet-pink. No yellow or orange. The light mode uses darker versions of the same colors.
 
 - The colors are in `quartz.config.yaml` under `theme.colors`. `tertiary` is the neon.
-- Keep the neon rare: the halo around my name, the section you're in, footnote numbers, the glowing line beside quotes, and the glow around links.
+- Keep the neon rare: the halo around my name, the section you're in, footnote numbers, the glowing line beside quotes, the thin line around callouts, and the glow around links.
 - Links have lilac text with 10% of the neon mixed in (`secondary`), no underline, and the same halo as my name: 10% normally, 30% when you hover. Set in `quartz/styles/custom.scss`.
 - People who ask their device for more contrast get underlines instead of the glow.
 - Lilac only means "you can click this". Quiet details use `gray`; lines and borders use `lightgray`. The line beside quotes is solid neon with a strong glow, much brighter than links. Quotes in a list have the same space below as above.
+- Epigraphs (`> [!epigraph]`) look like other quotes. Pull quotes have the same line with larger, lighter text: `> [!pull]` is full width, and `> [!pull|side]` sits to the right of the text (on a phone, both are full width).
+- Callouts (`> [!note] Title`) have a thin line around them with the title set into the top edge, no icon and no fill. The line is 75% neon and 25% link color, with a faint glow. Every type of callout looks the same.
 - Everyone sees dark mode first, whatever their device uses, and the button switches (`quartz/components/DarkByDefault.tsx`).

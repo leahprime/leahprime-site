@@ -316,6 +316,7 @@
   --link-glow-hover: #{halo(30%, 30%)};
   --line-glow: #{halo(30%, 30%)};
   --quote-glow: #{halo(40%, 40%)};
+  --callout-glow: 0 0 8px color-mix(in srgb, var(--tertiary) 18%, transparent);
 }
 
 :root[saved-theme="dark"] {
@@ -324,6 +325,9 @@
   --quote-glow:
     0 0 8px 1px color-mix(in srgb, var(--tertiary) 70%, transparent),
     0 0 22px 3px color-mix(in srgb, var(--tertiary) 40%, transparent);
+  --callout-glow:
+    0 0 10px color-mix(in srgb, var(--tertiary) 28%, transparent),
+    inset 0 0 10px color-mix(in srgb, var(--tertiary) 7%, transparent);
 }
 
 a {
@@ -353,6 +357,7 @@ a {
     --link-glow-hover: none;
     --line-glow: none;
     --quote-glow: none;
+    --callout-glow: none;
   }
 
   article a {
@@ -370,10 +375,7 @@ article a.footnote-link {
 
 // The line beside quotes is solid neon, with a brighter halo than links have. It's drawn on top
 // of a clear border, so only the line glows and not the whole quote.
-blockquote {
-  position: relative;
-  border-left-color: transparent;
-
+@mixin quote-line {
   &::before {
     content: "";
     position: absolute;
@@ -387,10 +389,112 @@ blockquote {
   }
 }
 
+blockquote {
+  position: relative;
+  border-left-color: transparent;
+
+  @include quote-line;
+}
+
 // Quartz removes the space under anything in a list item. Give quotes theirs back, so the line
 // doesn't run into the next item.
 .page article li > blockquote {
   margin-bottom: 1rem;
+}
+
+// Callouts (> [!note] Title) have a thin line around them, three quarters of the way from the link
+// color to the neon, with the title set into the top edge. Every type looks the same.
+.callout[data-callout] {
+  --callout-line: color-mix(in srgb, var(--tertiary) 75%, var(--secondary));
+  --color: var(--dark);
+  --border: var(--callout-line);
+  --bg: transparent;
+  margin: 1.8rem 0 1.5rem;
+  overflow: visible;
+  border-radius: 4px;
+  box-shadow: var(--callout-glow);
+
+  > .callout-title {
+    width: fit-content;
+    max-width: 100%;
+    margin: -0.8rem 0 0.2rem -0.4rem;
+    padding: 0 0.4rem;
+    background: var(--light);
+
+    > .callout-icon {
+      display: none;
+    }
+  }
+
+  > .callout-content > :last-child {
+    margin-bottom: 1rem;
+  }
+}
+
+// Epigraphs (> [!epigraph]) and pull quotes (> [!pull]) are quotes, so they have the line beside
+// quotes instead of a box, and no title.
+.callout:is([data-callout="epigraph"], [data-callout="pull"]) {
+  position: relative;
+  margin: 1rem 0;
+  padding: 0 0 0 calc(1rem + 3px);
+  border: 0;
+  box-shadow: none;
+
+  @include quote-line;
+
+  &::before {
+    left: 0;
+  }
+
+  > .callout-title {
+    display: none;
+  }
+
+  > .callout-content > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Pull quotes are larger.
+.callout[data-callout="pull"] {
+  margin: 2rem 0;
+  padding-left: 1.4rem;
+
+  > .callout-content > p {
+    margin: 0;
+    color: var(--dark);
+    font-size: 1.6rem;
+    font-weight: 300;
+    line-height: 1.35;
+    text-wrap: balance;
+
+    + p {
+      margin-top: 0.8rem;
+    }
+  }
+
+  // > [!pull|side] sits to the right of the text. On a phone it's the same as the others.
+  @media (min-width: 601px) {
+    &[data-callout-metadata="side"] {
+      float: right;
+      width: 44%;
+      margin: 0.4rem 0 1rem 1.8rem;
+      padding-left: 1.1rem;
+
+      > .callout-content > p {
+        font-size: 1.35rem;
+      }
+    }
+  }
+}
+
+// Keep a pull quote at the side from running into the next section, or past the end of the post.
+article:has(.callout[data-callout-metadata="side"]) {
+  display: flow-root;
+
+  :is(h1, h2, h3, blockquote, .callout:not([data-callout="pull"])) {
+    clear: right;
+  }
 }
 
 // The box with a citation's source or a footnote, when you hover over it.
