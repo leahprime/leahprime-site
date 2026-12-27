@@ -1,11 +1,11 @@
 ---
 type: page
 title: Writing
-description: Field Notes, Reflections, and Essays.
+description: Field notes, reflections, and essays.
 quartz-properties: false
 ---
 
-## [[field-notes|Field Notes]]
+## [[field-notes|Field notes]]
 
 ```base
 filters:
@@ -18,7 +18,7 @@ formulas:
   date: published.format("MMM D, YYYY")
 views:
   - type: list
-    name: Field Notes
+    name: Field notes
     order: [formula.post, formula.date]
     sort:
       - property: published

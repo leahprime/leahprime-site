@@ -8,16 +8,16 @@ Every post has one category, set by `form`. Its category page and the homepage p
 
 | Category    | `form`       | Page          | What it is                                                                                                                                            |
 | ----------- | ------------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Field Notes | `field-note` | `field-notes` | Bullet or number lists and a few short paragraphs, usually about one topic or idea. Sometimes a couple of links to resources or references.           |
-| Reflections | `reflection` | `reflections` | More structured than Field Notes, but still relatively unpolished. Personal reflections on something in my life or an experience.                     |
+| Field notes | `field-note` | `field-notes` | Bullet or number lists and a few short paragraphs, usually about one topic or idea. Sometimes a couple of links to resources or references.           |
+| Reflections | `reflection` | `reflections` | More structured than field notes, but still relatively unpolished. Personal reflections on something in my life or an experience.                     |
 | Essays      | `essay`      | `essays`      | Broader and less (though still somewhat) personal. Not a diary entry, but meant to collect and organize thoughts and positions. Often with citations. |
 | Reviews     | `review`     | `reviews`     | Personal reflections on a piece of media: books, opera, maybe film or games. The medium goes in `tags`.                                               |
 
 ## Titles and addresses
 
-- Titles and headings are in sentence case: capitalize the first word and names only, like "The DSM & mental health care". Category names (Field Notes, Reflections, Essays, Reviews) keep their capitals.
+- Titles and headings are in sentence case: capitalize the first word and names only, like "The DSM & mental health care". That goes for everything on the site, labels and category names included. Labels that come with Quartz are changed in `quartz/components/SentenceCase.tsx`.
 - Headings don't end with a colon.
-- Titles don't mention the category. It shows in the breadcrumbs (Leah (Prime) > Writing > Field Notes > Title, in small, light type, from `quartz/components/PostBreadcrumbs.tsx`).
+- Titles don't mention the category. It shows in the breadcrumbs (Leah (Prime) > Writing > Field notes > Title, in small, light type, from `quartz/components/PostBreadcrumbs.tsx`).
 - Under the title, posts show one line with the date and tags in small, light type (`quartz/components/PostMeta.tsx`). The description isn't shown on the page. The properties box is off.
 - The file name is the web address: lowercase with hyphens, the same as `slug`.
 - All pages sit directly in `content/`, not in category folders, so changing a post's category never breaks its link.
@@ -92,3 +92,45 @@ Dark gray background (not near-black, so white text isn't harsh), soft white tex
 - Epigraphs (`> [!epigraph]`) look like other quotes. Pull quotes have the same line with larger, lighter text: `> [!pull]` is full width, and `> [!pull|side]` sits to the right of the text (on a phone, both are full width).
 - Callouts (`> [!note] Title`) have a thin line around them with the title set into the top edge, no icon and no fill. The line is 75% neon and 25% link color, with a faint glow. Every type of callout looks the same.
 - Everyone sees dark mode first, whatever their device uses, and the button switches (`quartz/components/DarkByDefault.tsx`).
+
+## Text sizes
+
+Headings, my name and the header links are in Schibsted Grotesk. Everything else is in Source Sans Pro, and code is in IBM Plex Mono. 1rem is 16 pixels. Sizes are the same on a phone, except that pull quotes at the side become full size.
+
+| Size    | Used for                                                                                              |
+| ------- | ----------------------------------------------------------------------------------------------------- |
+| 1.75rem | The page title                                                                                        |
+| 1.6rem  | Pull quotes (1.35rem at the side)                                                                     |
+| 1.4rem  | `##` headings                                                                                         |
+| 1.3rem  | My name in the header                                                                                 |
+| 1.12rem | `###` headings                                                                                        |
+| 1rem    | Text, lists, quotes, callouts, tables, footnotes, references, the footer, and `####` headings         |
+| 0.95rem | Header links                                                                                          |
+| 0.9rem  | Code in a sentence                                                                                    |
+| 0.85rem | Small details: breadcrumbs, the date and tags, the source box, blocks of code. List dates are 0.83rem |
+
+- Use a size from this list instead of adding a new one.
+- Headings and my name are bold (700). Links, bold text, callout titles and header links are 600. Text is 400. Pull quotes, breadcrumbs, and the date and tags are light (300).
+
+## Spacing
+
+- Lines of text are about 72 characters long (`--text-width`, 30rem). The page is 40rem wide (`--page-width`), and only the header, footer, post lists, tables, code and images use all of it. Pull quotes at the side stick out into the extra space. On a phone, everything is the width of the screen.
+- Lines of text are 1.6rem apart, and paragraphs have 1rem between them.
+- Lists, quotes, tables, code and images have 1rem above and below. An image's caption is 0.5rem under it. Each level of a list is indented 2.5rem.
+- Pull quotes and dividers have 2rem above and below. Callouts have 1.8rem above, to leave room for the title in the line, and 1.5rem below.
+- The date and tags are 0.5rem under the title, with 2rem below them. The header has 3rem below it (2rem on a phone).
+- Sources in the reference list are 0.7rem apart.
+- When two spaces meet, the larger one counts; they don't add up. If a gap looks too big, two spaces are probably being added together.
+
+## Headings
+
+- The page title is the only first-level heading. It comes from `title`, so never type a `#` heading in a post.
+- Sections start at `##`. Use `###` only inside a `##` section, and don't skip a level.
+- Avoid `####`: it's the same size as the text. If a post seems to need it, use a list or bold words instead.
+- Every heading has 1rem below it, and more above it (1.9rem, 1.62rem and 1.5rem, from `##` to `####`), so it sits closer to its own section.
+- Headings are plain `dark` text, with no neon.
+- "See also" comes last in what I write. Footnotes and References add themselves after it.
+
+## Design template
+
+A private page shows every design element. It isn't in this repo, because `private/` is ignored. Run `node private/design-template/preview.mjs`, then open `http://localhost:8123/side-by-side` for dark and light together, or `/design-template` for the page by itself. Add new elements to it.

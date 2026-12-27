@@ -2,6 +2,7 @@ import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/conf
 import { componentRegistry } from "./quartz/components/registry"
 import { darkByDefault } from "./quartz/components/DarkByDefault"
 import { withCategory } from "./quartz/components/PostBreadcrumbs"
+import { sentenceCase, sentenceCasePages } from "./quartz/components/SentenceCase"
 import PostMeta from "./quartz/components/PostMeta"
 import SiteHeader from "./quartz/components/SiteHeader"
 import SourceBox from "./quartz/components/SourceBox"
@@ -30,6 +31,15 @@ for (const [name, { component, source, manifest }] of [...componentRegistry.getA
     componentRegistry.register(name, wrapped, source, manifest)
   }
 }
+
+// Labels in sentence case (see quartz/components/SentenceCase.tsx).
+for (const [name, { component, source, manifest }] of [...componentRegistry.getAll()]) {
+  if (/(tableofcontents|table-of-contents)$/i.test(name)) {
+    const wrapped = sentenceCase(component as QuartzComponentConstructor)
+    componentRegistry.register(name, wrapped, source, manifest)
+  }
+}
+config.plugins.pageTypes = config.plugins.pageTypes?.map(sentenceCasePages)
 
 export default config
 // loadQuartzConfig already built the layout; passing overrides (even none) rebuilds it, so the

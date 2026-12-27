@@ -1,7 +1,7 @@
 ---
 type: page
 title: Reflections
-description: "More structured than Field Notes, but still relatively unpolished. Written as personal reflections on something in my life, an experience, etc."
+description: "More structured than field notes, but still relatively unpolished. Written as personal reflections on something in my life, an experience, etc."
 quartz-properties: false
 ---
 

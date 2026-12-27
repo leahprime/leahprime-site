@@ -11,6 +11,8 @@
 // Post lists (the ```base blocks on the homepage and category pages): plain
 // bullets, with the publication date in small italics after each link.
 .bases-inline {
+  margin: 1rem 0;
+
   .bases-view-meta,
   .bases-list-separator,
   .list-bullet {
@@ -19,7 +21,7 @@
 
   .bases-list-group-list {
     display: block;
-    margin: 1rem 0;
+    margin: 0;
     padding-left: 2.5rem;
     line-height: 1.6rem;
   }
@@ -52,7 +54,7 @@
     padding: 0;
     background: none;
     text-align: left;
-    margin: 1rem 0;
+    margin: 0;
     font-size: 0;
 
     &::after {
@@ -75,10 +77,6 @@
 
 .categories li {
   break-inside: avoid;
-}
-
-.new-posts .bases-list-group-list {
-  margin: 0;
 }
 
 // The latest 10 posts sit in the two columns, 5 in each even if titles wrap.
@@ -122,8 +120,29 @@
   }
 }
 
+// Lines of text are about 72 characters long (--text-width). The page is a little wider, for the
+// header and for things that need the room: post lists, tables, code and images.
+:root {
+  --text-width: 30rem;
+  --page-width: 40rem;
+}
+
+.page article {
+  > :is(h1, p),
+  > .markdown-preview-view
+    > :not(
+      :has(
+        > :is(.table-container, figure, pre, .bases-page, .new-posts, .categories),
+        > .callout[data-callout-metadata="side"],
+        > p > .image-embed
+      )
+    ) {
+    max-width: var(--text-width);
+  }
+}
+
 // No left pane: links are in the header instead. On wide screens its column stays empty, so
-// the text sits in the middle of the page.
+// the page sits in the middle of the window, with the table of contents beside it.
 .page > #quartz-body {
   .sidebar.left {
     @media all and not ($desktop) {
@@ -131,9 +150,28 @@
     }
   }
 
+  @media all and ($desktop) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, var(--page-width)) minmax(
+        #{$sidePanelWidth},
+        1fr
+      );
+    // On a short page, the spare height goes below the footer and not above it.
+    grid-template-rows: auto auto 1fr;
+  }
+
+  @media all and not ($desktop) {
+    grid-template-columns: minmax(0, var(--page-width));
+    justify-content: center;
+  }
+
   @media all and ($tablet) {
-    grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "grid-header" "grid-center" "grid-sidebar-right" "grid-footer";
+  }
+
+  .sidebar.right {
+    @media all and ($desktop) {
+      max-width: $sidePanelWidth;
+    }
   }
 
   .page-header {
@@ -283,7 +321,8 @@
 
 // Under a post's title: the date and tags in small, light type.
 .post-meta {
-  margin: 0.5rem 0 2rem;
+  // 2rem in all: the first paragraph adds its own 1rem.
+  margin: 0.5rem 0 1rem;
 
   p {
     margin: 0;
@@ -426,6 +465,12 @@ blockquote {
     }
   }
 
+  // The spaces above and below things in a callout don't merge as they do in text, so only the ones
+  // below count.
+  > .callout-content > * {
+    margin-top: 0;
+  }
+
   > .callout-content > :last-child {
     margin-bottom: 1rem;
   }
@@ -552,4 +597,50 @@ article:has(.callout[data-callout-metadata="side"]) {
   > :last-child {
     margin-bottom: 0;
   }
+}
+
+// Tables line up with the text, with the same space around them as a paragraph.
+.table-container {
+  margin: 1rem 0;
+
+  > table {
+    margin: 0;
+  }
+
+  :is(th, td):first-child {
+    padding-left: 0;
+  }
+}
+
+// Quartz skips drawing images until you scroll to them, which makes the page jump.
+article img {
+  content-visibility: visible;
+}
+
+// An image has the same space around it as a paragraph, with its caption close below.
+article .image-embed {
+  display: block;
+
+  > img {
+    display: block;
+    margin: 0;
+  }
+
+  + br {
+    display: none;
+  }
+
+  ~ em {
+    display: block;
+    margin-top: 0.5rem;
+  }
+}
+
+// The footer: 2rem under its line, like other dividers.
+.page > #quartz-body .page-footer:empty {
+  display: none;
+}
+
+footer > p:first-child {
+  margin-top: 0;
 }

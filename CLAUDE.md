@@ -23,7 +23,7 @@ Use `shot.mjs` instead of starting a server and driving a browser. Crop to the p
 ## Where things are
 
 - Design: `quartz/styles/custom.scss`, with the color rules in `planning/site-guide.md` under Colors.
-- Leah's own components: `SiteHeader`, `PostBreadcrumbs`, `PostMeta`, `SourceBox` and `DarkByDefault` in `quartz/components/`, connected in `quartz.ts`.
+- Leah's own components: `SiteHeader`, `PostBreadcrumbs`, `PostMeta`, `SourceBox`, `DarkByDefault` and `SentenceCase` in `quartz/components/`, connected in `quartz.ts`.
 - The only change inside Quartz's own code is `postsOnly` in `quartz/plugins/builtins/contentIndex.ts`. Check it after updating Quartz.
 
 ## Read only what the task needs

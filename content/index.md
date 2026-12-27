@@ -43,7 +43,7 @@ views:
 
 <div class="categories">
 
-- [[field-notes|Field Notes]]
+- [[field-notes|Field notes]]
 - [[reflections|Reflections]]
 - [[essays|Essays]]
 - [[reviews|Reviews]]

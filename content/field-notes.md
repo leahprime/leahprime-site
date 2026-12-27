@@ -1,6 +1,6 @@
 ---
 type: page
-title: Field Notes
+title: Field notes
 description: "Bullet or number lists, a few short paragraphs, usually about one particular topic or idea."
 quartz-properties: false
 ---
@@ -16,7 +16,7 @@ formulas:
   date: published.format("MMM D, YYYY")
 views:
   - type: list
-    name: Field Notes
+    name: Field notes
     order: [formula.post, formula.date]
     sort:
       - property: published
