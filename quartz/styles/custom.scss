@@ -547,6 +547,44 @@ article:has(.callout[data-callout-metadata="side"]) {
   display: none;
 }
 
+// Links in the table of contents glow like other links when you hover. They're a little dim until
+// then.
+.toc ul.toc-content.overflow > li > a {
+  transition:
+    opacity 0.2s ease,
+    color 0.2s ease,
+    text-shadow 0.2s ease;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+  }
+}
+
+// These lists scroll when they're long, which cuts off anything outside them. Give the glow room.
+.sidebar.right > :is(.toc, .backlinks),
+.sidebar.right :is(ul.toc-content, .backlinks > ul).overflow {
+  margin-inline: -1rem;
+  padding-inline: 1rem;
+}
+
+// Raised footnote numbers don't push the lines of text apart.
+sup.footnote-ref,
+sup.footnote-ref a {
+  line-height: 0;
+}
+
+// The arrow after links to other sites sits close to the link, with no gap before punctuation.
+// Email addresses don't get one.
+a.external .external-icon {
+  width: 1ex;
+  margin: 0 0 0 0.15em;
+}
+
+a[href^="mailto:"] .external-icon {
+  display: none;
+}
+
 // The reference list at the end of a post. The first line of each source sticks out, so authors are
 // easy to scan. Its web addresses are long, so they aren't bold like other links.
 .references .csl-entry {
