@@ -59,12 +59,15 @@ Posts are written and edited in Obsidian, never in `content/`. The publish scrip
 
 1. Run `node scripts/publish.mjs "Post title"`. It takes out template comments and the "Field Note - " in the title, points links at site pages, builds "See also" from `related`, and fills in `status`, `published`, `slug` and `words` (the word count) in the Obsidian note. If anything breaks the rules above, it lists the problems and changes nothing.
 2. Look over the change, commit, and push `v5`. The site updates in about two minutes.
+3. Run `node scripts/deployed.mjs`. It waits for the update, then checks that every page loads.
 
 - `--all` updates every post marked `posted`.
 - `--revised` also sets `modified` to today, for a meaningful revision.
 - `--dry-run` says what would happen and changes nothing.
 
-Pushing runs `scripts/check-posts.mjs` and a test build first, and stops if either finds a problem.
+Pushing runs `scripts/check-posts.mjs` and a test build first, and stops if either finds a problem. Both use a clean copy of what was committed, so a forgotten file is caught.
+
+To look at a page before publishing, `node scripts/shot.mjs page-name` makes one image of it in dark and light mode. Add `--crop "blockquote"` for one part, or `--mobile`.
 
 Ideas, drafts and what's been published are tracked in Obsidian, not here.
 

@@ -60,6 +60,7 @@ const PREFIX = /^Field Note\s*[-:–]\s*/i
 
 // Read every post in the folder.
 const posts = []
+const unreadable = []
 for (const file of fs.readdirSync(vault, { recursive: true })) {
   if (!file.endsWith(".md")) continue
   const full = path.join(vault, file)
@@ -70,7 +71,8 @@ for (const file of fs.readdirSync(vault, { recursive: true })) {
   try {
     props = yaml.load(parts[1], { schema: yaml.JSON_SCHEMA }) ?? {}
   } catch (e) {
-    stop(`${file}: properties can't be read (${e.reason ?? e.message})`)
+    unreadable.push({ file, reason: e.reason ?? e.message })
+    continue
   }
   if (props.type !== "leahpri-post") continue
   const name = path.basename(file, ".md")
@@ -89,6 +91,15 @@ for (const file of fs.readdirSync(vault, { recursive: true })) {
 }
 
 const key = (s) => s.trim().toLowerCase()
+
+// A note with broken properties only gets in the way if it's one of the posts being published.
+for (const { file, reason } of unreadable) {
+  const message = `${file}: properties can't be read (${reason})`
+  const wanted = names.some((n) => key(n) === key(path.basename(file, ".md")))
+  if (wanted || flags.has("--all")) stop(message)
+  console.warn(`Skipped ${message}`)
+}
+
 const matches = (p, wanted) =>
   [p.name, p.name.replace(PREFIX, ""), String(p.props.title ?? ""), p.title, p.slug].some(
     (n) => key(n) === key(wanted),
@@ -133,6 +144,16 @@ const setProp = (fm, name, value) => {
   return line.test(fm) ? fm.replace(line, () => `${name}: ${value}`) : `${fm}\n${name}: ${value}`
 }
 
+// Sets code aside, so comments and [[links]] shown as examples are left as typed.
+const setCodeAside = (body) => {
+  const saved = []
+  const text = body.replace(/^([ \t]*)(`{3,}|~{3,})[\s\S]*?^[ \t]*\2|`[^`\n]+`/gm, (code) => {
+    saved.push(code)
+    return `\u0000${saved.length - 1}\u0000`
+  })
+  return { text, putBack: (s) => s.replace(/\u0000(\d+)\u0000/g, (_, i) => saved[i]) }
+}
+
 // Counts the words a reader sees: headings, text and footnotes, but not comments,
 // embeds, web addresses or the See also list.
 const countWords = (body) =>
@@ -162,7 +183,8 @@ const results = chosen.map((post) => {
     .replace(/^related:.*(?:\n[ \t]+-.*)*/m, (block) =>
       block.replace(/\[\[([^\]]+)\]\]/g, (_, l) => `[[${siteLink(l, post, false)}]]`),
     )
-  let body = post.body
+  const code = setCodeAside(post.body)
+  let body = code.text
     .replace(/<!--[\s\S]*?-->[ \t]*\n?/g, "")
     .replace(/%%[\s\S]*?%%[ \t]*\n?/g, "")
     .replace(/^> \[!epigraph\][^\n]*\n> Quotation, if any\.[^\n]*\n> — Author, \*Work\*\n*/m, "")
@@ -192,7 +214,7 @@ const results = chosen.map((post) => {
         : `${body.slice(0, notes).trimEnd()}\n\n${section}\n${body.slice(notes)}`
   }
   body = body.replace(/(?<!!)\[\[([^\]]+)\]\]/g, (_, l) => `[[${siteLink(l, post, true)}]]`)
-  const page = `---\n${siteFm}\n---\n\n${body.trim()}\n`
+  const page = `---\n${siteFm}\n---\n\n${code.putBack(body).trim()}\n`
 
   const target = path.join(contentDir, `${post.slug}.md`)
   const before = fs.existsSync(target) ? fs.readFileSync(target, "utf8") : null
@@ -253,5 +275,7 @@ for (const { post, before } of results) {
   }
 }
 if (changed > 0 && !dry) {
-  console.log("\nNext: look it over with `git diff`, commit, and push to publish.")
+  console.log(
+    "\nNext: look it over with `git diff`, commit, push, then run `node scripts/deployed.mjs`.",
+  )
 }

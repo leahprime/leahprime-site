@@ -95,6 +95,14 @@ for (const file of files) {
     if (!/\/status\/\d+$/.test(url)) add(`post embed should end after the status number: ${url}`)
   }
 
+  for (const [, src] of prose.matchAll(/!\[[^\]]*\]\(<?([^)>\s]+)[^)]*\)/g)) {
+    if (/^https?:/.test(src)) continue
+    const image = path.join(contentDir, src.startsWith("/") ? "" : path.dirname(file), src)
+    if (!fs.existsSync(image) && !fs.existsSync(decodeURI(image))) {
+      add(`shows an image that isn't on the site: ${src}`)
+    }
+  }
+
   // Footnotes and citations
   const defined = new Set([...prose.matchAll(/^\[\^([^\]]+)\]:/gm)].map((m) => m[1]))
   const used = new Set([...prose.matchAll(/\[\^([^\]]+)\](?!:)/g)].map((m) => m[1]))
