@@ -1,6 +1,6 @@
 ---
 type: leahpri-post
-title: "AI nihilism: the meaning crisis in the age of AI"
+title: "The meaning crisis in the age of AI"
 description: Brilliant, driven people will experience a "crisis of meaning" due to AI. To navigate this, we can learn a lot from how athletes navigate their "post-peak" identity, and the inner (or spiritual) work on the path towards wholeness.
 form: essay
 status: posted
@@ -17,12 +17,13 @@ aliases:
   - Post-peak
   - The post-peak athlete
   - the-privilege-of-decline
+  - ai-nihilism
 related:
   - "[[becoming-a-morning-person]]"
   - "[[the-dsm-and-mental-health-care]]"
 sources:
   - Haruki Murakami, What I Talk About When I Talk About Running
-slug: ai-nihilism
+slug: the-meaning-crisis
 ---
 
 In Haruki Murakami's book, *What I Talk About When I Talk About Running*, he reflects on the experience of the aging athlete: why continue running when he's past his athletic prime - when he'll never be faster or stronger than he was when he was younger? Why bother at all?

@@ -16,7 +16,7 @@ published: 2026-12-26
 aliases: []
 related:
   - "[[becoming-a-morning-person]]"
-  - "[[ai-nihilism]]"
+  - "[[the-meaning-crisis]]"
 sources:
   - "https://x.com/chercher_ai/status/1738626137859989899"
 slug: the-dsm-and-mental-health-care
@@ -45,4 +45,4 @@ Thoughts on the DSM and mental health care, which distill to:
 
 ## See also
 - [[becoming-a-morning-person|Becoming a morning person]]
-- [[ai-nihilism|AI nihilism: the meaning crisis in the age of AI]]
+- [[the-meaning-crisis|The meaning crisis in the age of AI]]

@@ -19,7 +19,7 @@ aliases:
   - Morning person
 related:
   - "[[on-sleeping-well]]"
-  - "[[ai-nihilism]]"
+  - "[[the-meaning-crisis]]"
 sources:
   - "Christopher Wallis (Hareesh), teachings on non-dual Tantrik Shaivism"
   - "Julia Cameron, The Artist's Way (morning pages)"
@@ -78,7 +78,7 @@ I suspect this ego attachment is lingering resentment from four years of high sc
 
 ## See also
 - [[on-sleeping-well|On sleeping well]]
-- [[ai-nihilism|AI nihilism: the meaning crisis in the age of AI]]
+- [[the-meaning-crisis|The meaning crisis in the age of AI]]
 
 [^1]: A close friend once told me he asks himself, "What would a person who loved himself do?" 
 
