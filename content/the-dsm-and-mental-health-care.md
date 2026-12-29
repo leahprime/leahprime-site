@@ -45,4 +45,4 @@ Thoughts on the DSM and mental health care, which distill to:
 
 ## See also
 - [[becoming-a-morning-person|Notes on becoming a morning person]]
-- [[the-privilege-of-decline|The privilege of decline: navigating the meaning crisis in the age of AI]]
+- [[the-privilege-of-decline|AI Nihilism: the meaning crisis in the age of AI]]

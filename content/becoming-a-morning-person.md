@@ -78,7 +78,7 @@ I suspect this ego attachment is lingering resentment from four years of high sc
 
 ## See also
 - [[on-sleeping-well|On sleeping well]]
-- [[the-privilege-of-decline|The privilege of decline: navigating the meaning crisis in the age of AI]]
+- [[the-privilege-of-decline|AI Nihilism: the meaning crisis in the age of AI]]
 
 [^1]: A close friend once told me he asks himself, "What would a person who loved himself do?" 
 

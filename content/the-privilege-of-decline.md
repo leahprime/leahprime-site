@@ -1,6 +1,6 @@
 ---
 type: leahpri-post
-title: "The privilege of decline: navigating the meaning crisis in the age of AI"
+title: "AI Nihilism: the meaning crisis in the age of AI"
 description: Brilliant, driven people will experience a "crisis of meaning" due to AI. To navigate this, we can learn a lot from how athletes navigate their "post-peak" identity, and the inner (or spiritual) work on the path towards wholeness.
 form: essay
 status: posted
