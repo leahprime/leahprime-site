@@ -9,7 +9,7 @@ tags:
   - tech
   - health
 created: 2026-12-28
-modified:
+modified: 2026-12-29
 published: 2026-12-28
 aliases: []
 related: []
@@ -101,14 +101,16 @@ Here's some of what I think is coming in 2027:
 ### Health and status
 
 19. Logging off, disconnection, and real-world time are the ultimate status signal and trend in conspicuous "consumption"
-20. Wellness and fitness (especially sleep optimization, stress reduction, and comprehensive integrated health) become enormous status symbols
+20. Wellness and fitness (especially sleep optimization, stress reduction, and comprehensive integrated health) become central status symbols
 	- Free time, too
-		- Sleep optimization and rest: big and growing alpha in these spaces. I've seen this coming since ~2020 and it's picking up speed
+		- Sleep optimization and rest: big and growing alpha here. I've seen this coming since ~2020 and it's picking up speed
 		- See: endurance sports (e.g., marathons, triathlons), which indicate a glut of time, energy, health
 		- See also: growing popularity of the Kurzweil-esque notion that AI's capabilities in HCLS will help us reach "escape velocity"
 			- Realistically: I think 2027 kicks off the period when meaningful interventions make human life extension feasible. Incrementally.
-				- Long-tail effects, which won't be measured or felt for years. But this is the leading edge.
-21. No cancer "cures". Enormous increase in personalized genetics-based treatment research/immunotherapy-style drugs
+				- Long-tail effects, which won't be measured or felt for years. This is the leading edge.
+21. No cancer "cures". 
+	- Big, big strides in personalized genetic vaccine, immunotherapy development
+		- [E.g. Moderna, Merck](https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html)
 	- The issue here, of course, is that developing medicine and running clinical trials are time-intensive
 		- FDA regulations and clinical approvals take too long. Medical travel becomes much more common for people seeking unregulated but promising treatment.
 			- (See: peptides in 2025-2026)
