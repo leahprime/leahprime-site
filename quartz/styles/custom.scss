@@ -127,9 +127,9 @@
   --page-width: 52rem;
 }
 
-// The homepage has short bits of text, so its lines are shorter: about 75 characters.
-body[data-slug="index"] {
-  --text-width: 32rem;
+// On the homepage, the lists of links are the same width as the text.
+body[data-slug="index"] :is(.new-posts, .categories) {
+  max-width: var(--text-width);
 }
 
 .page article {
