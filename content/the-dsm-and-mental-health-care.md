@@ -16,7 +16,7 @@ published: 2026-12-26
 aliases: []
 related:
   - "[[becoming-a-morning-person]]"
-  - "[[the-privilege-of-decline]]"
+  - "[[ai-nihilism]]"
 sources:
   - "https://x.com/chercher_ai/status/1738626137859989899"
 slug: the-dsm-and-mental-health-care
@@ -45,4 +45,4 @@ Thoughts on the DSM and mental health care, which distill to:
 
 ## See also
 - [[becoming-a-morning-person|Notes on becoming a morning person]]
-- [[the-privilege-of-decline|AI Nihilism: the meaning crisis in the age of AI]]
+- [[ai-nihilism|AI nihilism: the meaning crisis in the age of AI]]
