@@ -120,11 +120,11 @@
   }
 }
 
-// Lines of text are about 72 characters long (--text-width). The page is a little wider, for the
+// Lines of text are about 90 characters long (--text-width). The page is a little wider, for the
 // header and for things that need the room: post lists, tables, code and images.
 :root {
-  --text-width: 30rem;
-  --page-width: 40rem;
+  --text-width: 39rem;
+  --page-width: 52rem;
 }
 
 .page article {
