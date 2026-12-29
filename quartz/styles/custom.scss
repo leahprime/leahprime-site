@@ -446,6 +446,23 @@ blockquote {
   margin-bottom: 1rem;
 }
 
+// When items in a bullet list have a second paragraph (a book, then a comment on it), put space
+// between all of that list's items, so each one reads as a block.
+.page article ul:has(> li > p + p) > li:not(:last-child) {
+  margin-bottom: 0.8rem;
+}
+
+// The link icon that appears when you hover over a heading takes up room even while it's hidden. When
+// a heading nearly fills the line, the icon wraps and leaves an empty line underneath. Take it out of
+// the flow, and leave it out on phones, where there's no hover.
+.page article :is(h1, h2, h3, h4, h5, h6)[id] > a[role="anchor"] {
+  position: absolute;
+
+  @media all and ($mobile) {
+    display: none;
+  }
+}
+
 // Callouts (> [!note] Title) have a thin line around them, three quarters of the way from the link
 // color to the neon, with the title set into the top edge. Every type looks the same.
 .callout[data-callout] {
