@@ -44,5 +44,5 @@ Thoughts on the DSM and mental health care, which distill to:
 	1. It would be remiss to not mention: tactical intervention is often found outside the therapeutic environment entirely! E.g., money and financial security are enormous mitigators of anxiety and depression.
 
 ## See also
-- [[becoming-a-morning-person|Notes on becoming a morning person]]
+- [[becoming-a-morning-person|Becoming a morning person]]
 - [[ai-nihilism|AI nihilism: the meaning crisis in the age of AI]]

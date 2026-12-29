@@ -1,6 +1,6 @@
 ---
 type: leahpri-post
-title: Notes on becoming a morning person
+title: Becoming a morning person
 description: '~6 weeks into "early rising" and have thoughts to share: interventions, process, ego attachments, and personal considerations beyond the mechanics of "getting up."'
 form: reflection
 status: posted

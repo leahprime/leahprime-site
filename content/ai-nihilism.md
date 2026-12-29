@@ -73,5 +73,5 @@ Increase the surface area of your discomfort: it will diffuse your identity, dis
 I don't have to worry about being good, which means I can do it for the love of the game, baby. I'm a mid alpine skier, slowly learning telemark. I've ice climbed and built anchors in the snow. Backpacking. CrossFit. Yoga. Hiking. Long stretches of physical laziness. Climbed tens of thousands of stairs.
 
 ## See also
-- [[becoming-a-morning-person|Notes on becoming a morning person]]
+- [[becoming-a-morning-person|Becoming a morning person]]
 - [[the-dsm-and-mental-health-care|The DSM & mental health care]]
