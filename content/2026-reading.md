@@ -1,6 +1,6 @@
 ---
 type: leahpri-post
-title: "Books I read in 2026"
+title: "2026 reading"
 description: "Documenting 2026 reading: books finished, in-progress, abandoned. A note on what I'm looking forward to (re)visiting in 2027."
 form: reading
 status: posted
@@ -11,10 +11,11 @@ tags:
 created: 2026-12-29
 modified: 
 published: 2026-12-29
-aliases: []
+aliases:
+  - books-i-read-in-2026
 related: []
 sources: []
-slug: books-i-read-in-2026
+slug: 2026-reading
 ---
 
 ## Finished
