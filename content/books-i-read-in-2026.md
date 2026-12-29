@@ -2,7 +2,7 @@
 type: leahpri-post
 title: "Books I read in 2026"
 description: "Documenting 2026 reading: books finished, in-progress, abandoned. A note on what I'm looking forward to (re)visiting in 2027."
-form: review
+form: reading
 status: posted
 tags:
   - books
@@ -29,8 +29,8 @@ Books listed below have been read to completion in 2026. In hindsight, I read mo
 - *The Player of Games* (The Culture #2) - Iain M. Banks <small><em>(04/2026)</em></small>
 - *The Metamorphosis of Prime Intellect* - Roger Williams <small><em>(05/2026)</em></small>
 - *Aberration in the Heartland of the Real* - Wendy S. Painting <small><em>(07/2026)</em></small>
-- *Chaos* - Tom O'Neill with Dan Piepenbring <small><em>(08/2026)</em></small>
-- *PTL* - John Wigger <small><em>(08/2026)</em></small>
+- *Chaos: Charles Manson, the CIA, and the Secret History of the Sixties* - Tom O'Neill with Dan Piepenbring <small><em>(08/2026)</em></small>
+- *PTL: The Rise and Fall of Jim and Tammy Faye Bakker's Evangelical Empire* - John Wigger <small><em>(08/2026)</em></small>
 - *The Others* - Diana Walsh Pasulka <small><em>(08/2026)</em></small>
 - *VALIS* - Philip K. Dick <small><em>(08/2026)</em></small>
 - *Achilles in Vietnam* - Jonathan Shay <small><em>(09/2026)</em></small>

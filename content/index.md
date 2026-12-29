@@ -48,6 +48,7 @@ views:
 - [[reflections|Reflections]]
 - [[essays|Essays]]
 - [[reviews|Reviews]]
+- [[reading|Reading]]
 
 </div>
 

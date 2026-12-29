@@ -12,6 +12,7 @@ Every post has one category, set by `form`. Its category page and the homepage p
 | Reflections | `reflection` | `reflections` | More structured than field notes, but still relatively unpolished. Personal reflections on something in my life or an experience.                     |
 | Essays      | `essay`      | `essays`      | Broader and less (though still somewhat) personal. Not a diary entry, but meant to collect and organize thoughts and positions. Often with citations. |
 | Reviews     | `review`     | `reviews`     | Personal reflections on a piece of media: books, opera, maybe film or games. The medium goes in `tags`.                                               |
+| Reading     | `reading`    | `reading`     | Lists of what I've read, by year: finished, in progress and abandoned, with short comments. A piece about one book is a review.                       |
 
 ## Titles and addresses
 
@@ -44,7 +45,7 @@ Other pages (home, About, category pages) use `type: page` and need a `title` an
 
 ## Homepage
 
-The order is: intro, Start here, New, Categories, Find me elsewhere, Friends. "Find me elsewhere" is kept on the About page (`me.md`), and the homepage shows a copy, so edit it there. Every page has the same header and no left pane: my name (home), then Me, Writing, Friends, Links and Substack, then search and dark mode. The links are plain words: a glowing neon line appears under one when you hover, and stays under the section you're in. The links are a list in `quartz/components/SiteHeader.tsx`. Links shows up once `content/links.md` exists. Writing (`writing.md`) lists every post by category. Graph view and the Explorer are off.
+The order is: intro, Start here, New, Categories, Find me elsewhere, Friends. "Find me elsewhere" is kept on the About page (`me.md`), and the homepage shows a copy, so edit it there. Every page has the same header and no left pane: my name (home), then Me, Writing, Friends, Links and Substack, then search and dark mode. The links are plain words: a glowing neon line appears under one when you hover, and stays under the section you're in. The links are a list in `quartz/components/SiteHeader.tsx`. Links shows up once `content/links.md` exists. Writing (`writing.md`) lists every post by category; add Reviews to it when the first review is published. Graph view and the Explorer are off.
 
 ## Links and embeds
 

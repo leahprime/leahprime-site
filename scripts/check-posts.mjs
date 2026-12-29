@@ -19,6 +19,7 @@ const CATEGORIES = {
   reflection: "reflections",
   essay: "essays",
   review: "reviews",
+  reading: "reading",
 }
 
 const problems = []

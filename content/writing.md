@@ -1,7 +1,7 @@
 ---
 type: page
 title: Writing
-description: Field notes, reflections, essays, and reviews.
+description: Field notes, reflections, essays, and reading.
 quartz-properties: false
 enableToc: false
 ---
@@ -72,20 +72,20 @@ views:
         direction: ASC
 ```
 
-## [[reviews|Reviews]]
+## [[reading|Reading]]
 
 ```base
 filters:
   and:
     - type == "leahpri-post"
     - status == "posted"
-    - form == "review"
+    - form == "reading"
 formulas:
   post: link(file, title)
   date: published.format("MMM D, YYYY")
 views:
   - type: list
-    name: Reviews
+    name: Reading
     order: [formula.post, formula.date]
     sort:
       - property: published
