@@ -127,6 +127,11 @@
   --page-width: 52rem;
 }
 
+// The homepage has short bits of text, so its lines are shorter: about 75 characters.
+body[data-slug="index"] {
+  --text-width: 32rem;
+}
+
 .page article {
   > :is(h1, p),
   > .markdown-preview-view

@@ -115,7 +115,7 @@ Headings, my name and the header links are in Schibsted Grotesk. Everything else
 
 ## Spacing
 
-- Lines of text are about 90 characters long (`--text-width`, 39rem). The page is 52rem wide (`--page-width`), and only the header, footer, post lists, tables, code and images use all of it. Pull quotes at the side stick out into the extra space. On a phone, everything is the width of the screen.
+- Lines of text are about 90 characters long (`--text-width`, 39rem). On the homepage they're about 75 (32rem). The page is 52rem wide (`--page-width`), and only the header, footer, post lists, tables, code and images use all of it. Pull quotes at the side stick out into the extra space. On a phone, everything is the width of the screen.
 - Lines of text are 1.6rem apart, and paragraphs have 1rem between them.
 - Lists, quotes, tables, code and images have 1rem above and below. An image's caption is 0.5rem under it. Each level of a list is indented 2.5rem.
 - Pull quotes and dividers have 2rem above and below. Callouts have 1.8rem above, to leave room for the title in the line, and 1.5rem below.
