@@ -174,11 +174,13 @@ const results = chosen.map((post) => {
   if (!post.props.published) fm = setProp(fm, "published", today)
   if (!post.props.slug) fm = setProp(fm, "slug", post.slug)
   if (flags.has("--revised")) fm = setProp(fm, "modified", today)
-  const note = `---\n${setProp(fm, "words", countWords(post.body))}\n---\n${post.body}`
+  // count_words: false keeps a post out of the word goal.
+  const words = String(post.props.count_words) === "false" ? 0 : countWords(post.body)
+  const note = `---\n${setProp(fm, "words", words)}\n---\n${post.body}`
 
   // The site copy.
   const siteFm = fm
-    .replace(/\nwords:.*$/m, "") // only for the word goal in Obsidian
+    .replace(/\n(?:words|count_words):.*$/gm, "") // only for the word goal in Obsidian
     .replace(/^title:.*$/m, (l) => l.replace(/^(title:\s*["']?)Field Note\s*[-:–]\s*/i, "$1"))
     .replace(/^related:.*(?:\n[ \t]+-.*)*/m, (block) =>
       block.replace(/\[\[([^\]]+)\]\]/g, (_, l) => `[[${siteLink(l, post, false)}]]`),
