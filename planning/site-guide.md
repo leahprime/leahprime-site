@@ -13,6 +13,7 @@ Every post has one category, set by `form`. Its category page and the homepage p
 | Essays      | `essay`      | `essays`      | Broader and less (though still somewhat) personal. Not a diary entry, but meant to collect and organize thoughts and positions. Often with citations. |
 | Reviews     | `review`     | `reviews`     | Personal reflections on a piece of media: books, opera, maybe film or games. The medium goes in `tags`.                                               |
 | Reading     | `reading`    | `reading`     | Lists of what I've read, by year: finished, in progress and abandoned, with short comments. A piece about one book is a review.                       |
+| Film        | `film`       | `film`        | Lists of what I've watched, by year, with ratings. A piece about one film is a review.                                                                |
 
 ## Titles and addresses
 

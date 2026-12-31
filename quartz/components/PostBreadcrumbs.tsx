@@ -8,6 +8,7 @@ export const CATEGORY_PAGES: Record<string, FullSlug> = {
   essay: "essays" as FullSlug,
   review: "reviews" as FullSlug,
   reading: "reading" as FullSlug,
+  film: "film" as FullSlug,
 }
 
 const HOME = "Leah (Prime)"

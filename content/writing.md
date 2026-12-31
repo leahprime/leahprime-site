@@ -1,7 +1,7 @@
 ---
 type: page
 title: Writing
-description: Field notes, reflections, essays, and reading.
+description: Field notes, reflections, essays, reading, and film.
 quartz-properties: false
 enableToc: false
 ---
@@ -86,6 +86,28 @@ formulas:
 views:
   - type: list
     name: Reading
+    order: [formula.post, formula.date]
+    sort:
+      - property: published
+        direction: DESC
+      - property: title
+        direction: ASC
+```
+
+## [[film|Film]]
+
+```base
+filters:
+  and:
+    - type == "leahpri-post"
+    - status == "posted"
+    - form == "film"
+formulas:
+  post: link(file, title)
+  date: published.format("MMM D, YYYY")
+views:
+  - type: list
+    name: Film
     order: [formula.post, formula.date]
     sort:
       - property: published
