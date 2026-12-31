@@ -24,7 +24,7 @@ slug: 2026-in-film
 - *Disclosure Day* (2026) - ★★½ <small><em>(06/2026)</em></small>
 - *I Love Boosters* (2026) - ★★ <small><em>(06/2026)</em></small>
 - *The Odyssey* (2026) - ★★½ <small><em>(09/2026)</em></small>
-- *Ghost in the Shell* (1995) - ★★★★ <small><em>(09/2026)</em></small>
+- *Ghost in the Shell* (1995) - ★★★ <small><em>(09/2026)</em></small>
 - *Digger* (2026) - ★★★★ <small><em>(10/2026)</em></small>
 - *You Can See Everything* (2026) - ★★★★★ <small><em>(10/2026)</em></small>
 - *The Devils* (1971) - ★★★★ <small><em>(10/2026)</em></small>
