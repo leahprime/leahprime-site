@@ -22,24 +22,24 @@ slug: 2026-in-reading
 ## Finished
 Books listed below have been read to completion in 2026. In hindsight, I read more than I realized: in fits and starts over the year, often dyadic reading of complementary works. About 30% of my reading was in physical books, 70% on Kindle.
 
-- *The Faithful Executioner* - Joel F. Harrington <small><em>(01/2026)</em></small>
-- *Piranesi* - Susanna Clarke <small><em>(01/2026)</em></small>
-- *Laurus* - Eugene Vodolazkin <small><em>(02/2026)</em></small>
-- *The Unwomanly Face of War* - Svetlana Alexievich <small><em>(02/2026)</em></small>
-- *Voices from Chernobyl* - Svetlana Alexievich <small><em>(03/2026)</em></small>
-- *A Month in the Country* - J. L. Carr <small><em>(04/2026)</em></small>
-- *The Player of Games* (The Culture #2) - Iain M. Banks <small><em>(04/2026)</em></small>
-- *The Metamorphosis of Prime Intellect* - Roger Williams <small><em>(05/2026)</em></small>
-- *Aberration in the Heartland of the Real* - Wendy S. Painting <small><em>(07/2026)</em></small>
-- *Chaos: Charles Manson, the CIA, and the Secret History of the Sixties* - Tom O'Neill with Dan Piepenbring <small><em>(08/2026)</em></small>
-- *PTL: The Rise and Fall of Jim and Tammy Faye Bakker's Evangelical Empire* - John Wigger <small><em>(08/2026)</em></small>
-- *The Others* - Diana Walsh Pasulka <small><em>(08/2026)</em></small>
-- *VALIS* - Philip K. Dick <small><em>(08/2026)</em></small>
-- *Achilles in Vietnam* - Jonathan Shay <small><em>(09/2026)</em></small>
-- *The Fort Bragg Cartel* - Seth Harp <small><em>(09/2026)</em></small>
-- *Learning to Die in the Anthropocene* - Roy Scranton <small><em>(10/2026)</em></small>
-- *The End of Everything* - M. John Harrison <small><em>(11/2026)</em></small>
-- *The New Dark Ages* - James Marriott <small><em>(11/2026)</em></small>
+1. *The Faithful Executioner* - Joel F. Harrington <small><em>(01/2026)</em></small>
+2. *Piranesi* - Susanna Clarke <small><em>(01/2026)</em></small>
+3. *Laurus* - Eugene Vodolazkin <small><em>(02/2026)</em></small>
+4. *The Unwomanly Face of War* - Svetlana Alexievich <small><em>(02/2026)</em></small>
+5. *Voices from Chernobyl* - Svetlana Alexievich <small><em>(03/2026)</em></small>
+6. *A Month in the Country* - J. L. Carr <small><em>(04/2026)</em></small>
+7. *The Player of Games* (The Culture #2) - Iain M. Banks <small><em>(04/2026)</em></small>
+8. *The Metamorphosis of Prime Intellect* - Roger Williams <small><em>(05/2026)</em></small>
+9. *Aberration in the Heartland of the Real* - Wendy S. Painting <small><em>(07/2026)</em></small>
+10. *Chaos: Charles Manson, the CIA, and the Secret History of the Sixties* - Tom O'Neill with Dan Piepenbring <small><em>(08/2026)</em></small>
+11. *PTL: The Rise and Fall of Jim and Tammy Faye Bakker's Evangelical Empire* - John Wigger <small><em>(08/2026)</em></small>
+12. *The Others* - Diana Walsh Pasulka <small><em>(08/2026)</em></small>
+13. *VALIS* - Philip K. Dick <small><em>(08/2026)</em></small>
+14. *Achilles in Vietnam* - Jonathan Shay <small><em>(09/2026)</em></small>
+15. *The Fort Bragg Cartel* - Seth Harp <small><em>(09/2026)</em></small>
+16. *Learning to Die in the Anthropocene* - Roy Scranton <small><em>(10/2026)</em></small>
+17. *The End of Everything* - M. John Harrison <small><em>(11/2026)</em></small>
+18. *The New Dark Ages* - James Marriott <small><em>(11/2026)</em></small>
 
 ## Started but did not finish
 

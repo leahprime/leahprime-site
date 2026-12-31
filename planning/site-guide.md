@@ -6,14 +6,14 @@ The rules for leahpri.me. `scripts/check-posts.mjs` checks most of them on every
 
 Every post has one category, set by `form`. Its category page and the homepage pick it up from there.
 
-| Category    | `form`       | Page          | What it is                                                                                                                                            |
-| ----------- | ------------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Field notes | `field-note` | `field-notes` | Bullet or number lists and a few short paragraphs, usually about one topic or idea. Sometimes a couple of links to resources or references.           |
-| Reflections | `reflection` | `reflections` | More structured than field notes, but still relatively unpolished. Personal reflections on something in my life or an experience.                     |
-| Essays      | `essay`      | `essays`      | Broader and less (though still somewhat) personal. Not a diary entry, but meant to collect and organize thoughts and positions. Often with citations. |
-| Reviews     | `review`     | `reviews`     | Personal reflections on a piece of media: books, opera, maybe film or games. The medium goes in `tags`.                                               |
-| Reading     | `reading`    | `reading`     | Lists of what I've read, by year: finished, in progress and abandoned, with short comments. A piece about one book is a review.                       |
-| Film        | `film`       | `film`        | Lists of what I've watched, by year, with ratings. A piece about one film is a review.                                                                |
+| Category    | `form`       | Page          | What it is                                                                                                                                                                         |
+| ----------- | ------------ | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Field notes | `field-note` | `field-notes` | Bullet or number lists and a few short paragraphs, usually about one topic or idea. Sometimes a couple of links to resources or references.                                        |
+| Reflections | `reflection` | `reflections` | More structured than field notes, but still relatively unpolished. Personal reflections on something in my life or an experience.                                                  |
+| Essays      | `essay`      | `essays`      | Broader and less (though still somewhat) personal. Not a diary entry, but meant to collect and organize thoughts and positions. Often with citations.                              |
+| Reviews     | `review`     | `reviews`     | Personal reflections on a piece of media: books, opera, maybe film or games. The medium goes in `tags`.                                                                            |
+| Reading     | `reading`    | `reading`     | Lists of what I've read, by year: finished, in progress and abandoned, with short comments. Finished books are numbered; the rest are bullets. A piece about one book is a review. |
+| Film        | `film`       | `film`        | Lists of what I've watched, by year, with ratings, as a numbered list. A piece about one film is a review.                                                                         |
 
 ## Titles and addresses
 
