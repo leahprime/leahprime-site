@@ -60,12 +60,14 @@ I was ready for a year of peace and calm, and 2026 delivered.
 
 ## Events from 2026
 Very little travel compared to prior years - what a relief! We attended amazing concerts and otherwise enjoyed a bucolic year in the beautiful Pioneer Valley. 
-* February 2026: Disney World together, where we build lightsabers
-	* February 2026 is when I experience my first bout with future shock about the acceleration of AI and its implications. 
-* March 2026: Blood Incantation (Worcester, MA)
-* June 2026: Denver, CO
-	* Lord Huron at Red Rocks
-	* Lord Huron at Fiddler's Green
+* February 2026: 
+	* Disney World together, where we build lightsabers
+	* February 2026 is when I experience my first bout with future shock about AI and its implications. 
+* March 2026: 
+	* Blood Incantation (Worcester, MA)
+* June 2026: 
+	* Lord Huron at Red Rocks (Denver, CO)
+	* Lord Huron at Fiddler's Green (Denver, CO)
 * September 2026: 
 	* RPM Fest (Western MA)
 	* Domi and JD Beck (Boston, MA)
@@ -75,7 +77,8 @@ Very little travel compared to prior years - what a relief! We attended amazing 
 * November 2026:
 	* Neurosis, High on Fire (Brooklyn, NY)
 	* Sleep (Hudson, NY)
-* December 2026: Lord Huron *23 Nights at the Broken Bottle* (Albany, NY)
+* December 2026: 
+	* Lord Huron *23 Nights at the Broken Bottle* (Albany, NY)
 	* I buy my first guitar and start learning to play
 
 ## Reflections on 2026
@@ -118,4 +121,4 @@ Regarding AI: To the extent possible, I feel ready for the changes ahead. I feel
 
 ### Check-ins and reviews
 
-- I set up an agent to run monthly and quarterly check-ins and track work and obligations across my life.
+- I set up an agent to run monthly and quarterly check-ins and track work and obligations across my life
