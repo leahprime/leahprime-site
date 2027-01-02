@@ -55,6 +55,7 @@ The incredible audacity of it all.
 How strong and brave their parents were, Agnieszka and Kazimierz, watching their children depart one by one. To be left, to allow themselves to be left. For their children to seek greater things. I want to reach back to tell them: it was worth it. Thank you. The impossible enormity of your loss, the most human experience, was the price for an astonishing reward to your descendants. Look! See what happened: Anna was married without her parents. She had children. Her children ran businesses, they could read and write, they owned homes and property. Her grandchildren were educated at the world's finest institutions, they saw wild success, had families, owned property, were safe, warm, free, literate. 
 
 (The literacy! My god. More than one marriage certificate in my family was signed by a witness on behalf of both bride and groom, in the presence of a priest, because neither could write their own name.
+
 According to the ship's passenger records, Anna could read, but not write. However, the 1920 Census indicates she could neither read nor write. And here I am: my home packed with books. I read for pleasure, I write for pleasure. I grew up in a home filled with books.)
 
 Sitting on the fireplace mantel of my house is a framed telegram. It was sent to celebrate the marriage of my maternal grandparents. It's dated May 19, 1946. It reads:
