@@ -1,15 +1,14 @@
 ---
 type: leahpri-post
-title: "2026 in reading"
+title: 2026 in reading
 description: "Documenting 2026 reading: books finished, in-progress, abandoned. A note on what I'm looking forward to (re)visiting in 2027."
 form: reading
 status: posted
 tags:
   - books
   - reading
-  - "2026"
 created: 2026-12-29
-modified: 
+modified:
 published: 2026-12-29
 aliases:
   - books-i-read-in-2026
@@ -30,16 +29,17 @@ Books listed below have been read to completion in 2026. In hindsight, I read mo
 6. *A Month in the Country* - J. L. Carr <small><em>(04/2026)</em></small>
 7. *The Player of Games* (The Culture #2) - Iain M. Banks <small><em>(04/2026)</em></small>
 8. *The Metamorphosis of Prime Intellect* - Roger Williams <small><em>(05/2026)</em></small>
-9. *Aberration in the Heartland of the Real* - Wendy S. Painting <small><em>(07/2026)</em></small>
-10. *Chaos: Charles Manson, the CIA, and the Secret History of the Sixties* - Tom O'Neill with Dan Piepenbring <small><em>(08/2026)</em></small>
-11. *PTL: The Rise and Fall of Jim and Tammy Faye Bakker's Evangelical Empire* - John Wigger <small><em>(08/2026)</em></small>
-12. *The Others* - Diana Walsh Pasulka <small><em>(08/2026)</em></small>
-13. *VALIS* - Philip K. Dick <small><em>(08/2026)</em></small>
-14. *Achilles in Vietnam* - Jonathan Shay <small><em>(09/2026)</em></small>
-15. *The Fort Bragg Cartel* - Seth Harp <small><em>(09/2026)</em></small>
-16. *Learning to Die in the Anthropocene* - Roy Scranton <small><em>(10/2026)</em></small>
-17. *The End of Everything* - M. John Harrison <small><em>(11/2026)</em></small>
-18. *The New Dark Ages* - James Marriott <small><em>(11/2026)</em></small>
+9. *Esoterika* - Mitch Horowitz <small><em>(06/2026)</em></small>
+10. *Aberration in the Heartland of the Real* - Wendy S. Painting <small><em>(07/2026)</em></small>
+11. *Chaos: Charles Manson, the CIA, and the Secret History of the Sixties* - Tom O'Neill with Dan Piepenbring <small><em>(08/2026)</em></small>
+12. *PTL: The Rise and Fall of Jim and Tammy Faye Bakker's Evangelical Empire* - John Wigger <small><em>(08/2026)</em></small>
+13. *The Others* - Diana Walsh Pasulka <small><em>(08/2026)</em></small>
+14. *VALIS* - Philip K. Dick <small><em>(08/2026)</em></small>
+15. *Achilles in Vietnam* - Jonathan Shay <small><em>(09/2026)</em></small>
+16. *The Fort Bragg Cartel* - Seth Harp <small><em>(09/2026)</em></small>
+17. *Learning to Die in the Anthropocene* - Roy Scranton <small><em>(10/2026)</em></small>
+18. *The End of Everything* - M. John Harrison <small><em>(11/2026)</em></small>
+19. *The New Dark Ages* - James Marriott <small><em>(11/2026)</em></small>
 
 ## Started but did not finish
 
